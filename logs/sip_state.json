@@ -16,8 +16,10 @@
    "level": 74.19,
    "atr": 1.311628571428572,
    "entry_id": "f458bc33-98d8-4a6e-84a4-1caad75dc7d8",
-   "stop_id": null,
-   "fill": null
+   "stop_id": "869d6be7-1b7c-4394-9703-9d99d748dea6",
+   "fill": 74.18,
+   "stop": 74.31,
+   "filled_qty": 18
   },
   "WY": {
    "side": -1,
@@ -68,7 +70,7 @@
   }
  },
  "picked": true,
- "done": false,
+ "done": true,
  "restarts": {},
  "picks": [
   {
@@ -267,5 +269,6 @@
   "EQT",
   "MPLX",
   "GNRC"
- ]
+ ],
+ "finished": true
 }

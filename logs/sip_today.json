@@ -1,134 +1,50 @@
 {
- "day": "2026-11-27",
+ "day": "2026-11-30",
  "mode": "trade",
  "results": [
   {
-   "symbol": "MO",
-   "side": 1,
-   "level": 75.57,
-   "fill": 75.59,
-   "triggered": true,
-   "pnl": 20.88,
-   "slippage_bps": 2.65
-  },
-  {
-   "symbol": "SEDG",
-   "side": 1,
-   "level": 21.02,
-   "fill": 21.084462,
-   "triggered": true,
-   "pnl": -13.94,
-   "slippage_bps": 30.67
-  },
-  {
-   "symbol": "ALKS",
+   "symbol": "REG",
    "side": -1,
-   "level": 50.57,
-   "fill": 50.4,
+   "level": 74.19,
+   "fill": 74.18,
    "triggered": true,
-   "pnl": -7.56,
-   "slippage_bps": 33.62
+   "pnl": -3.63,
+   "slippage_bps": 1.35
   },
   {
-   "symbol": "EUFN",
-   "side": 1,
-   "level": 37.86,
-   "fill": 37.87,
-   "triggered": true,
-   "pnl": -3.24,
-   "slippage_bps": 2.64
-  },
-  {
-   "symbol": "GLUE",
+   "symbol": "VYLR",
    "side": -1,
-   "level": 8.81,
-   "fill": 8.79,
+   "level": 69.91,
+   "fill": 69.87,
    "triggered": true,
-   "pnl": -12.69,
-   "slippage_bps": 22.7
-  },
-  {
-   "symbol": "ERO",
-   "side": -1,
-   "level": 20.54,
-   "fill": 20.505455,
-   "triggered": true,
-   "pnl": -14.7,
-   "slippage_bps": 16.82
-  },
-  {
-   "symbol": "XP",
-   "side": -1,
-   "level": 16.78,
-   "fill": 16.753827,
-   "triggered": true,
-   "pnl": -7.79,
-   "slippage_bps": 15.6
-  },
-  {
-   "symbol": "ENPH",
-   "side": -1,
-   "level": 21.48,
-   "fill": 21.426667,
-   "triggered": true,
-   "pnl": -16.59,
-   "slippage_bps": 24.83
-  },
-  {
-   "symbol": "EQH",
-   "side": 1,
-   "level": 54.39,
-   "fill": 54.44,
-   "triggered": true,
-   "pnl": -7.5,
-   "slippage_bps": 9.19
-  },
-  {
-   "symbol": "RLAY",
-   "side": -1,
-   "level": 18.2,
-   "fill": 18.09,
-   "triggered": true,
-   "pnl": -9.0,
-   "slippage_bps": 60.44
-  },
-  {
-   "symbol": "VFLO",
-   "side": 1,
-   "level": 50.56,
-   "fill": 50.57,
-   "triggered": true,
-   "pnl": -3.24,
-   "slippage_bps": 1.98
-  },
-  {
-   "symbol": "VRTX",
-   "side": -1,
-   "level": 506.69,
-   "fill": 506.5,
-   "triggered": true,
-   "pnl": -3.49,
-   "slippage_bps": 3.75
+   "pnl": -5.7,
+   "slippage_bps": 5.72
   }
  ],
- "budget": 27436.855,
+ "budget": 27397.255,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 16.21,
-  "real_days": 1,
-  "real_total_pct": -0.29
+  "slippage_bps": 12.39,
+  "real_days": 2,
+  "real_total_pct": -0.32
  },
  "refused": [
-  "UPBD",
-  "HAYW",
-  "OVV",
-  "YPF",
-  "VRTX",
-  "RLAY",
-  "ALKS"
+  "LFST",
+  "SMMT",
+  "CHA",
+  "FLUT",
+  "SLM",
+  "TRGP",
+  "ENTG",
+  "OMC",
+  "ULCC",
+  "PNFP",
+  "EQT",
+  "MPLX",
+  "GNRC"
  ]
 }
