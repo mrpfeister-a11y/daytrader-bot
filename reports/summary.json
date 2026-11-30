@@ -1,97 +1,46 @@
 {
- "day": "2026-11-27",
- "made": "2026-11-27T18:01:00+00:00",
+ "day": "2026-11-30",
+ "made": "2026-11-30T21:01:01+00:00",
  "account": {
-  "equity": 54794.85,
-  "day_usd": -78.86,
-  "day_pct": -0.1437,
-  "total_usd": -54.24,
-  "total_pct": -0.0989
+  "equity": 54785.18,
+  "day_usd": -9.33,
+  "day_pct": -0.017,
+  "total_usd": -63.91,
+  "total_pct": -0.1165
  },
  "bot8": {
-  "budget": 27436.85,
+  "budget": 27397.26,
   "mode": "trade",
   "day_usd": 0.0,
   "day_pct": 0.0,
   "total_usd": 24.71,
-  "total_pct": 0.0901,
-  "checks": 13,
+  "total_pct": 0.0902,
+  "checks": 25,
   "problems": [
-   "only 13 of ~24 checks ran today",
-   "bot #9: Alpaca refused 7 order(s)"
+   "bot #9: Alpaca refused 13 order(s)"
   ],
   "trades": []
  },
  "bot9": {
-  "budget": 27436.85,
+  "budget": 27397.26,
   "mode": "trade",
-  "day_usd": -78.86,
-  "day_pct": -0.2874,
-  "total_usd": -78.86,
-  "total_pct": -0.2874,
-  "picked": 12,
-  "triggered": 12,
-  "won": 1,
+  "day_usd": -9.33,
+  "day_pct": -0.0341,
+  "total_usd": -88.19,
+  "total_pct": -0.3219,
+  "picked": 2,
+  "triggered": 2,
+  "won": 0,
   "results": [
    {
-    "symbol": "MO",
-    "side": "buy",
-    "pnl": 20.88
-   },
-   {
-    "symbol": "EUFN",
-    "side": "buy",
-    "pnl": -3.24
-   },
-   {
-    "symbol": "VFLO",
-    "side": "buy",
-    "pnl": -3.24
-   },
-   {
-    "symbol": "VRTX",
+    "symbol": "REG",
     "side": "short",
-    "pnl": -3.49
+    "pnl": -3.63
    },
    {
-    "symbol": "EQH",
-    "side": "buy",
-    "pnl": -7.5
-   },
-   {
-    "symbol": "ALKS",
+    "symbol": "VYLR",
     "side": "short",
-    "pnl": -7.56
-   },
-   {
-    "symbol": "XP",
-    "side": "short",
-    "pnl": -7.79
-   },
-   {
-    "symbol": "RLAY",
-    "side": "short",
-    "pnl": -9.0
-   },
-   {
-    "symbol": "GLUE",
-    "side": "short",
-    "pnl": -12.69
-   },
-   {
-    "symbol": "SEDG",
-    "side": "buy",
-    "pnl": -13.94
-   },
-   {
-    "symbol": "ERO",
-    "side": "short",
-    "pnl": -14.7
-   },
-   {
-    "symbol": "ENPH",
-    "side": "short",
-    "pnl": -16.59
+    "pnl": -5.7
    }
   ]
  }
