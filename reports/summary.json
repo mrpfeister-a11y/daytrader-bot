@@ -1,6 +1,6 @@
 {
- "day": "2026-11-30",
- "made": "2026-11-30T21:01:01+00:00",
+ "day": "2026-12-01",
+ "made": "2026-12-01T06:08:04+00:00",
  "account": {
   "equity": 54785.18,
   "day_usd": -9.33,
@@ -15,33 +15,23 @@
   "day_pct": 0.0,
   "total_usd": 24.71,
   "total_pct": 0.0902,
-  "checks": 25,
+  "checks": 0,
   "problems": [
-   "bot #9: Alpaca refused 13 order(s)"
+   "only 0 of ~24 checks ran today",
+   "bot #9 results missing"
   ],
   "trades": []
  },
  "bot9": {
   "budget": 27397.26,
-  "mode": "trade",
-  "day_usd": -9.33,
-  "day_pct": -0.0341,
+  "mode": "missing",
+  "day_usd": 0,
+  "day_pct": 0.0,
   "total_usd": -88.19,
   "total_pct": -0.3219,
-  "picked": 2,
-  "triggered": 2,
+  "picked": 0,
+  "triggered": 0,
   "won": 0,
-  "results": [
-   {
-    "symbol": "REG",
-    "side": "short",
-    "pnl": -3.63
-   },
-   {
-    "symbol": "VYLR",
-    "side": "short",
-    "pnl": -5.7
-   }
-  ]
+  "results": []
  }
 }
