@@ -1,10 +1,1 @@
-notify
-⚠️ Bot #9 skipped 13 of its 15 trades today - needs your OK on a fix.
-
-What happened: at 9:35 most of today's picks had already moved past their breakout price, so Alpaca refused bot #9's "stop" entry orders ("stop price must be greater/less than current price") and it just skipped them. Only REG and VYLR traded. Its tested rules (the practice simulation) would have entered those at the market price instead, so live trading isn't matching what was tested. Same thing on Nov 27 (7 skipped).
-
-Suggested fix (ready, not pushed): when Alpaca refuses an entry for exactly that reason, enter at market instead - same size, same stop-loss right after. Bot #9's tests pass with it. I didn't push it because it changes which trades get placed, so that's your call. Reply/tell Claude "push the bot #9 market-entry fix" if you want it.
-
-Everything else is fine: bot #8 ran all day (25 checks), today's report was sent, no errors, no lost logs.
-
-Paper money - not financial advice.
+session - backup starter
