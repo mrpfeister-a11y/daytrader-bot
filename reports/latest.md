@@ -1,8 +1,8 @@
-# Day-trader report Tue Dec 01
+# Day-trader report Wed Dec 02
 
-💰 **Whole account** (both bots): today -0.02% (-$9.33) · since start -0.12% (-$63.91)
+💰 **Whole account** (both bots): today +0.00% (+$0.00) · since start -0.12% (-$63.98)
 
-## 🤖 Bot #8 - winners vs. losers (budget $27,397)
+## 🤖 Bot #8 - winners vs. losers (budget $27,393)
 
 Today +0.00% (+$0.00) · since start +$24.71
 
@@ -14,7 +14,7 @@ Today +0.00% (+$0.00) · since start +$24.71
 
 📚 Learned so far: right 66.7% of 3 live guesses (backtest said 55.9%); real trading cost 5.71 bps per trade
 
-🏆 Champion vs. challenger, day 2: current model n/a bps per guess (0 guesses) vs. new model n/a bps (0 guesses)
+🏆 Champion vs. challenger, day 3: current model n/a bps per guess (0 guesses) vs. new model n/a bps (0 guesses)
 
 🧪 Last honesty test (2026-11-24): final exam +0.19% over 252 days, Sharpe 1.18 -> PASSED
 

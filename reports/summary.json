@@ -1,15 +1,15 @@
 {
- "day": "2026-12-01",
- "made": "2026-12-01T06:08:04+00:00",
+ "day": "2026-12-02",
+ "made": "2026-12-02T11:53:03+00:00",
  "account": {
-  "equity": 54785.18,
-  "day_usd": -9.33,
-  "day_pct": -0.017,
-  "total_usd": -63.91,
-  "total_pct": -0.1165
+  "equity": 54785.11,
+  "day_usd": 0.0,
+  "day_pct": 0.0,
+  "total_usd": -63.98,
+  "total_pct": -0.1166
  },
  "bot8": {
-  "budget": 27397.26,
+  "budget": 27392.56,
   "mode": "trade",
   "day_usd": 0.0,
   "day_pct": 0.0,
@@ -23,7 +23,7 @@
   "trades": []
  },
  "bot9": {
-  "budget": 27397.26,
+  "budget": 27392.56,
   "mode": "missing",
   "day_usd": 0,
   "day_pct": 0.0,
