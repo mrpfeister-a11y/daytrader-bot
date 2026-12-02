@@ -1,12 +1,1 @@
-notify
-🛠️ Bot #9 did not trade today (Tue Dec 1) - it never started. Bot #8 was fine.
-
-What broke: GitHub skipped all of bot #9's daytime scheduled starts today, and the backup starter's restart didn't fire because requests/sip.txt already held the exact same line from yesterday ("session - backup starter"), so writing it again changed nothing and GitHub never started bot #9.
-
-What I did: wrote "session" to requests/sip.txt and pushed. That runs bot #9 now (market closed, so it only cleans up any leftovers) and means tomorrow's backup-starter write is a real change, so it will start bot #9 again. No code, strategy or limits changed; no tests needed.
-
-Bot #8: 25 checks, report sent, no errors, no restarts, no lost logs.
-
-Optional for you: have the backup starter put the date in its line (e.g. "session 2026-12-02") so this can't repeat.
-
-Paper money - not financial advice.
+session - backup starter
