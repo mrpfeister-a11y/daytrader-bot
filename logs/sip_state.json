@@ -70,8 +70,10 @@
    "level": 50.72,
    "atr": 1.4806214285714279,
    "entry_id": "3af0300f-ddfc-4f87-b1cc-993d431d8322",
-   "stop_id": null,
-   "fill": null
+   "stop_id": "5a6a0fce-8e92-47ab-ad8c-0047dcaeaccd",
+   "fill": 50.78,
+   "stop": 50.63,
+   "filled_qty": 27
   },
   "ADMA": {
    "side": 1,
@@ -129,7 +131,7 @@
   }
  },
  "picked": true,
- "done": false,
+ "done": true,
  "restarts": {},
  "picks": [
   {
@@ -325,5 +327,6 @@
   "HELP",
   "BDX",
   "VOYG"
- ]
+ ],
+ "finished": true
 }
