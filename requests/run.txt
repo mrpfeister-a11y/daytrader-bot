@@ -1,10 +1,1 @@
-notify
-⚠️ Your daily reports for Dec 1 and Dec 2 were empty - they went out before the market opened.
-
-Trading itself was fine: bot #8 ran 25 checks today, no crashes, no restarts; bot #9 traded normally (BNS, BOX, ADMA, MDB...).
-
-Cause (a bug): a run started very early (1:08 AM on Dec 1, 6:53 AM today) saw the market closed, sent the report right away and marked the day as done, so the real after-close report never went out.
-
-I wrote a small fix (only send the report after today's close) plus a test, but I was not allowed to push it, and the tests can't run in my sandbox. Please approve the fix in a Claude Code session (or ask me to push it), then send the `report` command to get today's real report.
-
-Paper money - not financial advice.
+session - backup starter
