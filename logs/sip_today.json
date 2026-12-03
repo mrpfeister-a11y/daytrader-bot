@@ -1,128 +1,74 @@
 {
- "day": "2026-12-02",
+ "day": "2026-12-03",
  "mode": "trade",
  "results": [
   {
-   "symbol": "BNS",
+   "symbol": "UPBD",
    "side": 1,
-   "level": 82.17,
-   "fill": 82.2375,
+   "level": 29.34,
+   "fill": 29.35,
    "triggered": true,
-   "pnl": 29.11,
-   "slippage_bps": 8.21
+   "pnl": 8.28,
+   "slippage_bps": 3.41
   },
   {
-   "symbol": "BOX",
+   "symbol": "PNC",
    "side": 1,
-   "level": 50.72,
-   "fill": 50.78,
+   "level": 214.03,
+   "fill": 214.24,
    "triggered": true,
-   "pnl": -4.86,
-   "slippage_bps": 11.83
+   "pnl": -1.38,
+   "slippage_bps": 9.81
   },
   {
-   "symbol": "ADMA",
+   "symbol": "DOCU",
    "side": 1,
-   "level": 13.23,
-   "fill": 13.240485,
+   "level": 78.69,
+   "fill": 78.72,
    "triggered": true,
-   "pnl": -7.15,
-   "slippage_bps": 7.93
+   "pnl": -6.46,
+   "slippage_bps": 3.81
   },
   {
-   "symbol": "MDB",
-   "side": -1,
-   "level": 280.23,
-   "fill": 279.9,
-   "triggered": true,
-   "pnl": -8.12,
-   "slippage_bps": 11.78
-  },
-  {
-   "symbol": "ICE",
+   "symbol": "G",
    "side": 1,
-   "level": 181.12,
-   "fill": 181.142857,
-   "triggered": true,
-   "pnl": -3.73,
-   "slippage_bps": 1.26
-  },
-  {
-   "symbol": "CRDO",
-   "side": 1,
-   "level": 112.78,
-   "fill": 112.88,
-   "triggered": true,
-   "pnl": -18.6,
-   "slippage_bps": 8.87
-  },
-  {
-   "symbol": "GTLB",
-   "side": -1,
-   "level": 54.25,
-   "fill": 54.1192,
-   "triggered": true,
-   "pnl": -5.56,
-   "slippage_bps": 24.11
-  },
-  {
-   "symbol": "VOYG",
-   "side": 1,
-   "level": 20.02,
-   "fill": 20.21,
-   "triggered": true,
-   "pnl": -17.68,
-   "slippage_bps": 94.91
-  },
-  {
-   "symbol": "BAM",
-   "side": 1,
-   "level": 55.06,
-   "fill": 55.09,
-   "triggered": true,
-   "pnl": -4.08,
-   "slippage_bps": 5.45
-  },
-  {
-   "symbol": "BDX",
-   "side": 1,
-   "level": 214.74,
-   "fill": 214.78,
+   "level": 44.82,
+   "fill": 44.85,
    "triggered": true,
    "pnl": -4.2,
-   "slippage_bps": 1.86
+   "slippage_bps": 6.69
   },
   {
-   "symbol": "ASAN",
-   "side": 1,
-   "level": 11.1,
-   "fill": 11.119756,
+   "symbol": "TAC",
+   "side": -1,
+   "level": 14.7,
+   "fill": 14.694409,
    "triggered": true,
-   "pnl": -17.19,
-   "slippage_bps": 17.8
+   "pnl": -6.1,
+   "slippage_bps": 3.8
   }
  ],
- "budget": 27392.555,
+ "budget": 27361.37,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 9.19,
-  "real_days": 3,
-  "real_total_pct": -0.55
+  "slippage_bps": 8.54,
+  "real_days": 4,
+  "real_total_pct": -0.58
  },
  "refused": [
-  "LFTO",
-  "PCOR",
-  "SARO",
-  "BOTZ",
-  "AHR",
-  "M",
-  "CSGP",
-  "HELP",
-  "BDX",
-  "VOYG"
+  "VSXY",
+  "LSCC",
+  "BIIB",
+  "QBTS",
+  "BHVN",
+  "BB",
+  "HRL",
+  "CRM",
+  "RGTI",
+  "BOTZ"
  ]
 }
