@@ -1,1 +1,14 @@
-session - backup starter
+notify
+⚠️ Today's report (Dec 4) was empty again - it went out at 4:18 AM, before the market opened. Same bug as Dec 1/2; the fix was never merged.
+
+Trading itself was fine: bot #8 ran all 25 checks, no crashes, no restarts, no refused orders.
+
+I wrote the fix (report only after today's close) plus a test, and put it on branch claude/fix-report-before-open. I was not allowed to push it to main, and the tests can't run in my sandbox (it only compiled + passed a quick offline check).
+
+What you need to do:
+1. Merge branch claude/fix-report-before-open into main (after running python tests/test_bot.py if you can).
+2. To get today's real report: in logs/state.json change "report_sent" to "2026-12-03", then put the word report in requests/run.txt and push.
+
+Until it's merged, any day with an early-morning run will get an empty report.
+
+Paper money - not financial advice.
