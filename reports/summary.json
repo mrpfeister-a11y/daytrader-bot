@@ -1,6 +1,6 @@
 {
- "day": "2026-12-03",
- "made": "2026-12-03T21:01:01+00:00",
+ "day": "2026-12-04",
+ "made": "2026-12-04T09:18:48+00:00",
  "account": {
   "equity": 54712.88,
   "day_usd": -9.86,
@@ -15,48 +15,23 @@
   "day_pct": 0.0,
   "total_usd": 24.71,
   "total_pct": 0.0903,
-  "checks": 25,
+  "checks": 0,
   "problems": [
-   "bot #9: Alpaca refused 10 order(s)"
+   "only 0 of ~24 checks ran today",
+   "bot #9 results missing"
   ],
   "trades": []
  },
  "bot9": {
   "budget": 27361.37,
-  "mode": "trade",
-  "day_usd": -9.86,
-  "day_pct": -0.036,
+  "mode": "missing",
+  "day_usd": 0,
+  "day_pct": 0.0,
   "total_usd": -98.05,
   "total_pct": -0.3584,
-  "picked": 5,
-  "triggered": 5,
-  "won": 1,
-  "results": [
-   {
-    "symbol": "UPBD",
-    "side": "buy",
-    "pnl": 8.28
-   },
-   {
-    "symbol": "PNC",
-    "side": "buy",
-    "pnl": -1.38
-   },
-   {
-    "symbol": "G",
-    "side": "buy",
-    "pnl": -4.2
-   },
-   {
-    "symbol": "TAC",
-    "side": "short",
-    "pnl": -6.1
-   },
-   {
-    "symbol": "DOCU",
-    "side": "buy",
-    "pnl": -6.46
-   }
-  ]
+  "picked": 0,
+  "triggered": 0,
+  "won": 0,
+  "results": []
  }
 }
