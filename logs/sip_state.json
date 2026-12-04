@@ -116,7 +116,7 @@
   }
  },
  "picked": true,
- "done": false,
+ "done": true,
  "restarts": {},
  "picks": [
   {
@@ -315,5 +315,6 @@
   "GWRE",
   "INGM",
   "VRSN"
- ]
+ ],
+ "finished": true
 }

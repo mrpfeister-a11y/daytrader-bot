@@ -1,74 +1,113 @@
 {
- "day": "2026-12-03",
+ "day": "2026-12-04",
  "mode": "trade",
  "results": [
   {
-   "symbol": "UPBD",
-   "side": 1,
-   "level": 29.34,
-   "fill": 29.35,
+   "symbol": "AI",
+   "side": -1,
+   "level": 6.9,
+   "fill": 6.899394,
    "triggered": true,
-   "pnl": 8.28,
-   "slippage_bps": 3.41
+   "pnl": -17.94,
+   "slippage_bps": 0.88
   },
   {
-   "symbol": "PNC",
+   "symbol": "RPRX",
    "side": 1,
-   "level": 214.03,
-   "fill": 214.24,
+   "level": 73.18,
+   "fill": 73.185,
    "triggered": true,
-   "pnl": -1.38,
-   "slippage_bps": 9.81
+   "pnl": -2.97,
+   "slippage_bps": 0.68
+  },
+  {
+   "symbol": "VRSN",
+   "side": 1,
+   "level": 338.01,
+   "fill": 339.24,
+   "triggered": true,
+   "pnl": -3.96,
+   "slippage_bps": 36.39
+  },
+  {
+   "symbol": "INGM",
+   "side": 1,
+   "level": 27.45,
+   "fill": 27.55,
+   "triggered": true,
+   "pnl": -8.9,
+   "slippage_bps": 36.43
+  },
+  {
+   "symbol": "S",
+   "side": 1,
+   "level": 31.75,
+   "fill": 31.82,
+   "triggered": true,
+   "pnl": -9.03,
+   "slippage_bps": 22.05
+  },
+  {
+   "symbol": "GWRE",
+   "side": 1,
+   "level": 148.2,
+   "fill": 149.25,
+   "triggered": true,
+   "pnl": -18.33,
+   "slippage_bps": 70.85
+  },
+  {
+   "symbol": "AKAM",
+   "side": 1,
+   "level": 107.39,
+   "fill": 107.62,
+   "triggered": true,
+   "pnl": -6.48,
+   "slippage_bps": 21.42
   },
   {
    "symbol": "DOCU",
    "side": 1,
-   "level": 78.69,
-   "fill": 78.72,
+   "level": 91.95,
+   "fill": 92.466429,
    "triggered": true,
-   "pnl": -6.46,
-   "slippage_bps": 3.81
+   "pnl": -5.83,
+   "slippage_bps": 56.16
   },
   {
-   "symbol": "G",
+   "symbol": "TTD",
    "side": 1,
-   "level": 44.82,
-   "fill": 44.85,
+   "level": 16.24,
+   "fill": 16.237143,
    "triggered": true,
-   "pnl": -4.2,
-   "slippage_bps": 6.69
-  },
-  {
-   "symbol": "TAC",
-   "side": -1,
-   "level": 14.7,
-   "fill": 14.694409,
-   "triggered": true,
-   "pnl": -6.1,
-   "slippage_bps": 3.8
+   "pnl": -9.84,
+   "slippage_bps": -1.76
   }
  ],
- "budget": 27361.37,
+ "budget": 27356.365,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 8.54,
-  "real_days": 4,
-  "real_total_pct": -0.58
+  "slippage_bps": 9.19,
+  "real_days": 5,
+  "real_total_pct": -0.89
  },
  "refused": [
-  "VSXY",
-  "LSCC",
-  "BIIB",
-  "QBTS",
-  "BHVN",
-  "BB",
-  "HRL",
-  "CRM",
-  "RGTI",
-  "BOTZ"
+  "PRVA",
+  "TRVI",
+  "NRG",
+  "Z",
+  "SAIL",
+  "PCOR",
+  "COO",
+  "VRSK",
+  "VEEV",
+  "AKAM",
+  "GWRE",
+  "INGM",
+  "VRSN"
  ]
 }
