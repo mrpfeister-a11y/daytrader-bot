@@ -154,6 +154,10 @@ c = FakeClient()
 ny = live.NY
 d0 = datetime.fromisoformat(review_day).replace(tzinfo=ny)
 open_t, close_t = d0.replace(hour=9, minute=30), d0.replace(hour=16)
+c.clocks = [clock(False, d0.replace(hour=4, minute=18), open_t, close_t)]       # a run at 4 AM (Dec 1/2/4 bug)
+run.session()
+ok(not any(s[0].startswith("report") for s in SENT) and live.load_state().get("report_sent") != review_day,
+   "a run before the open sends no report and leaves the day open")
 c.clocks = [clock(False, d0.replace(hour=9, minute=10), open_t, close_t),        # waits for the open
             clock(True, d0.replace(hour=10, minute=1), open_t + timedelta(days=1), close_t),
             clock(True, d0.replace(hour=11, minute=1), open_t + timedelta(days=1), close_t),
