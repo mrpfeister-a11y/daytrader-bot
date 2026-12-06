@@ -55,10 +55,21 @@ def check_guard(c, st) -> bool:
     return ok
 
 
+def market_closed_for_today(c, day: str) -> bool:
+    """True only after today's close (not before the open: a run started at 4 AM must not report)."""
+    clock = c.get_clock()
+    if clock.is_open:
+        return False
+    return clock.next_open.astimezone(live.NY).date().isoformat() != day
+
+
 def after_close(c, st, bundle):
-    """Report once per trading day, then retrain if the model is a week old."""
+    """Report once per trading day (after the close), then retrain if the model is a week old."""
     day = live.today_ny()
     if day < config.FIRST_TRADING_DAY or st.get("report_sent") == day or not is_trading_day(c, day):
+        return
+    if not market_closed_for_today(c, day):
+        log.info("Today's market has not closed yet - the report waits for the close.")
         return
     title, md, urgent = review.daily_report(c, bundle, st, day)
     notify.send(title, md, urgent=urgent)
