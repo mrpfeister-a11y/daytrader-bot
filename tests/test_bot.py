@@ -309,6 +309,7 @@ class SipClient:
         self.pos = {"SPY": 10}                       # bot #8's position - must never be touched
         self.orders = {}
         self.cancelled, self.closed = [], []
+        self.price = {}                              # current prices (for refusing stale stops)
 
     def get_all_assets(self, req):
         mk = lambda s, ex="NASDAQ", short=True: Obj(symbol=s, tradable=True, exchange=Obj(value=ex),
@@ -322,8 +323,12 @@ class SipClient:
         return [Obj(symbol=s, qty=str(q), market_value=str(q * 50.0)) for s, q in self.pos.items()]
 
     def submit_order(self, req):
+        sp = getattr(req, "stop_price", None)
+        px = self.price.get(req.symbol)
+        if sp is not None and px is not None and req.side.value == "buy" and sp <= px:
+            raise RuntimeError('{"code":42210000,"message":"stop price must be greater than current price"}')
         o = FakeOrder(id=f"s{len(self.orders)}", symbol=req.symbol, side=req.side, qty=req.qty,
-                      stop_price=req.stop_price, status=Obj(value="accepted"), filled_qty="0",
+                      stop_price=sp, status=Obj(value="accepted"), filled_qty="0",
                       filled_avg_price=None, filled_at=None)
         self.orders[o.id] = o
         return o
@@ -384,6 +389,14 @@ st9 = {"day": DAY9, "orders": {}, "picked": True, "done": False}
 sip.place_entries(sc, picks, sizes, st9)
 o = list(sc.orders.values())[0]
 ok(o.symbol == "ZZZA" and o.side.value == "buy" and o.stop_price == 51.0, "buy-stop placed at the 5-minute high")
+# price already above the level at 9:35 -> Alpaca refuses the stop; enter at market like simulate()
+scg = SipClient()
+scg.price["ZZZA"] = 51.40
+stg = {"day": DAY9, "orders": {}, "picked": True, "done": False}
+sip.place_entries(scg, picks, sizes, stg)
+og = list(scg.orders.values())
+ok(len(og) == 1 and og[0].stop_price is None and "ZZZA" in stg["orders"] and not stg.get("refused"),
+   "breakout already past its level: entered at market, not skipped (bug of Nov 30)")
 sc.fill("ZZZA", 51.02)
 sip.manage(sc, st9, 0.10)
 stops = [x for x in sc.orders.values() if x.side.value == "sell"]
