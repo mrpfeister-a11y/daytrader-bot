@@ -1,34 +1,33 @@
 {
- "day": "2026-12-04",
- "made": "2026-12-04T09:18:48+00:00",
+ "day": "2026-12-07",
+ "made": "2026-12-07T21:01:01+00:00",
  "account": {
-  "equity": 54712.88,
-  "day_usd": -9.86,
-  "day_pct": -0.018,
-  "total_usd": -136.21,
-  "total_pct": -0.2483
+  "equity": 54629.19,
+  "day_usd": 0.0,
+  "day_pct": 0.0,
+  "total_usd": -219.9,
+  "total_pct": -0.4009
  },
  "bot8": {
-  "budget": 27361.37,
+  "budget": 27314.6,
   "mode": "trade",
   "day_usd": 0.0,
   "day_pct": 0.0,
   "total_usd": 24.71,
-  "total_pct": 0.0903,
-  "checks": 0,
+  "total_pct": 0.0905,
+  "checks": 25,
   "problems": [
-   "only 0 of ~24 checks ran today",
    "bot #9 results missing"
   ],
   "trades": []
  },
  "bot9": {
-  "budget": 27361.37,
+  "budget": 27314.6,
   "mode": "missing",
   "day_usd": 0,
   "day_pct": 0.0,
   "total_usd": -98.05,
-  "total_pct": -0.3584,
+  "total_pct": -0.359,
   "picked": 0,
   "triggered": 0,
   "won": 0,
