@@ -1,12 +1,12 @@
 {
- "day": "2026-12-07",
- "made": "2026-12-07T21:01:01+00:00",
+ "day": "2026-12-08",
+ "made": "2026-12-08T21:01:00+00:00",
  "account": {
-  "equity": 54629.19,
-  "day_usd": 0.0,
-  "day_pct": 0.0,
-  "total_usd": -219.9,
-  "total_pct": -0.4009
+  "equity": 54527.97,
+  "day_usd": -101.22,
+  "day_pct": -0.1853,
+  "total_usd": -321.12,
+  "total_pct": -0.5855
  },
  "bot8": {
   "budget": 27314.6,
@@ -17,20 +17,96 @@
   "total_pct": 0.0905,
   "checks": 25,
   "problems": [
-   "bot #9 results missing"
+   "bot #9: Alpaca refused 8 order(s)"
   ],
   "trades": []
  },
  "bot9": {
   "budget": 27314.6,
-  "mode": "missing",
-  "day_usd": 0,
-  "day_pct": 0.0,
-  "total_usd": -98.05,
-  "total_pct": -0.359,
-  "picked": 0,
-  "triggered": 0,
-  "won": 0,
-  "results": []
+  "mode": "trade",
+  "day_usd": -101.22,
+  "day_pct": -0.3706,
+  "total_usd": -199.27,
+  "total_pct": -0.7295,
+  "picked": 15,
+  "triggered": 15,
+  "won": 3,
+  "results": [
+   {
+    "symbol": "CYTK",
+    "side": "short",
+    "pnl": 2.34
+   },
+   {
+    "symbol": "SAIL",
+    "side": "short",
+    "pnl": 0.12
+   },
+   {
+    "symbol": "COGT",
+    "side": "short",
+    "pnl": 0.04
+   },
+   {
+    "symbol": "AESI",
+    "side": "short",
+    "pnl": -2.48
+   },
+   {
+    "symbol": "BAX",
+    "side": "short",
+    "pnl": -2.5
+   },
+   {
+    "symbol": "IVZ",
+    "side": "short",
+    "pnl": -2.82
+   },
+   {
+    "symbol": "RRC",
+    "side": "buy",
+    "pnl": -4.05
+   },
+   {
+    "symbol": "CUBE",
+    "side": "short",
+    "pnl": -5.4
+   },
+   {
+    "symbol": "SUNB",
+    "side": "buy",
+    "pnl": -6.4
+   },
+   {
+    "symbol": "JEF",
+    "side": "short",
+    "pnl": -7.04
+   },
+   {
+    "symbol": "CNM",
+    "side": "buy",
+    "pnl": -7.82
+   },
+   {
+    "symbol": "OLLI",
+    "side": "buy",
+    "pnl": -9.15
+   },
+   {
+    "symbol": "GDDY",
+    "side": "short",
+    "pnl": -13.0
+   },
+   {
+    "symbol": "CWK",
+    "side": "buy",
+    "pnl": -15.68
+   },
+   {
+    "symbol": "ERAS",
+    "side": "short",
+    "pnl": -27.38
+   }
+  ]
  }
 }
