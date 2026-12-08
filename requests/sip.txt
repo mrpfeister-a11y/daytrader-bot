@@ -1,2 +1,1 @@
-session
-watchdog: bot #9 did not start on Dec 7 (GitHub schedule never fired) - check it still starts and sweep any leftovers
+session - backup starter

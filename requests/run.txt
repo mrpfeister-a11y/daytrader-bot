@@ -1,7 +1,1 @@
-notify
-⚠️ Bot #9 (stocks in play) sat out all of Mon Dec 7 - no trades, no loss.
-Why: GitHub's timer never started it (bot #8's timer missed too, but your morning backup starter rescued bot #8 - it only restarts bot #8, not bot #9).
-What I did: started bot #9 by hand after the close - it ran fine, no errors, nothing left open. It should start normally tomorrow.
-What you can do: have the morning backup starter also put "session" in requests/sip.txt, so bot #9 gets rescued too.
-Bot #8: all good - 25 checks, report sent, no trades today.
-Paper money - not financial advice.
+session - backup starter
