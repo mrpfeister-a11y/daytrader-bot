@@ -1,7 +1,395 @@
 {
- "day": "2026-12-07",
- "orders": {},
- "picked": false,
- "done": false,
- "restarts": {}
+ "day": "2026-12-08",
+ "orders": {
+  "LTH": {
+   "side": 1,
+   "qty": 29,
+   "level": 46.55,
+   "atr": 1.5375071428571434,
+   "entry_id": "b798e494-9328-4059-804d-3ce65614501a",
+   "stop_id": null,
+   "fill": null
+  },
+  "BKV": {
+   "side": -1,
+   "qty": 113,
+   "level": 12.03,
+   "atr": 1.1039285714285718,
+   "entry_id": "2cc44892-4f96-4251-815f-5f6164aec80a",
+   "stop_id": null,
+   "fill": null
+  },
+  "COGT": {
+   "side": -1,
+   "qty": 53,
+   "level": 25.68,
+   "atr": 2.1860785714285713,
+   "entry_id": "e71d5362-202d-469d-8afb-b937c61b9d0c",
+   "stop_id": null,
+   "fill": null
+  },
+  "CWK": {
+   "side": 1,
+   "qty": 98,
+   "level": 13.91,
+   "atr": 0.5023571428571428,
+   "entry_id": "80c8b7b8-697d-4fed-84dc-c391a8d9020f",
+   "stop_id": "closed-instead",
+   "fill": 14.09,
+   "filled_qty": 98
+  },
+  "RRC": {
+   "side": 1,
+   "qty": 27,
+   "level": 50.19,
+   "atr": 1.453571428571428,
+   "entry_id": "942c114e-34ea-4a15-bc8e-76d59371316a",
+   "stop_id": "closed-instead",
+   "fill": 50.41,
+   "filled_qty": 27
+  },
+  "CYTK": {
+   "side": -1,
+   "qty": 24,
+   "level": 55.42,
+   "atr": 2.648250000000001,
+   "entry_id": "bf05202a-c204-4284-a5de-12eb4818cd10",
+   "stop_id": "db202efd-e4c5-4a8b-a14e-f4e2cb5f9748",
+   "fill": 55.784583,
+   "stop": 56.05,
+   "filled_qty": 24
+  },
+  "AVTR": {
+   "side": -1,
+   "qty": 95,
+   "level": 14.34,
+   "atr": 0.5368571428571433,
+   "entry_id": "109f20d8-d68b-497d-8615-44f82ff4affb",
+   "stop_id": null,
+   "fill": null
+  },
+  "OLLI": {
+   "side": 1,
+   "qty": 15,
+   "level": 89.11,
+   "atr": 4.325507142857146,
+   "entry_id": "f11dc7ef-f572-4c49-84dc-9ca9fd06baac",
+   "stop_id": "closed-instead",
+   "fill": 89.96,
+   "filled_qty": 15
+  },
+  "CUBE": {
+   "side": -1,
+   "qty": 30,
+   "level": 44.85,
+   "atr": 0.7886571428571431,
+   "entry_id": "a6fdb930-94e4-43be-89de-4d867b45b3b8",
+   "stop_id": "closed-instead",
+   "fill": 44.66,
+   "filled_qty": 30
+  },
+  "JEF": {
+   "side": -1,
+   "qty": 32,
+   "level": 42.27,
+   "atr": 1.606928571428572,
+   "entry_id": "3fa5e06d-78db-417a-a6d6-fd5bb7881683",
+   "stop_id": "closed-instead",
+   "fill": 42.0,
+   "filled_qty": 32
+  },
+  "SAIL": {
+   "side": -1,
+   "qty": 54,
+   "level": 24.93,
+   "atr": 1.8925214285714278,
+   "entry_id": "1a6d842a-c064-40c8-9617-9b5e67162652",
+   "stop_id": null,
+   "fill": null
+  },
+  "SUNB": {
+   "side": 1,
+   "qty": 16,
+   "level": 84.02,
+   "atr": 3.09642857142857,
+   "entry_id": "bcc1cec5-f3ab-42ad-9205-627c4411e261",
+   "stop_id": "closed-instead",
+   "fill": 84.47,
+   "filled_qty": 16
+  },
+  "T": {
+   "side": 1,
+   "qty": 61,
+   "level": 22.11,
+   "atr": 0.5583928571428574,
+   "entry_id": "ed410c16-b874-4385-83af-a49bf4a3cfd7",
+   "stop_id": null,
+   "fill": null
+  },
+  "CNM": {
+   "side": 1,
+   "qty": 34,
+   "level": 39.07,
+   "atr": 1.6498785714285715,
+   "entry_id": "3e23ec9f-7e15-43cc-ba53-2c3c0df5260d",
+   "stop_id": "closed-instead",
+   "fill": 39.11,
+   "filled_qty": 34
+  },
+  "DHT": {
+   "side": -1,
+   "qty": 62,
+   "level": 21.91,
+   "atr": 0.8276571428571431,
+   "entry_id": "f98d8af3-bb40-4e8f-af8b-dd1e71d2ea68",
+   "stop_id": null,
+   "fill": null
+  },
+  "GDDY": {
+   "side": -1,
+   "qty": 13,
+   "level": 99.45,
+   "atr": 4.848692857142855,
+   "entry_id": "4f6c97f2-2a6d-4bbb-af92-cfa2061f691f",
+   "stop_id": "closed-instead",
+   "fill": 99.3,
+   "filled_qty": 13
+  },
+  "BAX": {
+   "side": -1,
+   "qty": 50,
+   "level": 26.86,
+   "atr": 0.9162357142857144,
+   "entry_id": "de47512b-b7ee-4c18-9815-d0fbe3f52dbe",
+   "stop_id": null,
+   "fill": null
+  },
+  "IVZ": {
+   "side": -1,
+   "qty": 47,
+   "level": 28.56,
+   "atr": 1.0352714285714275,
+   "entry_id": "9b2f805e-77e1-49bf-a773-c03d9fc56584",
+   "stop_id": "6cfe6f9d-8544-4bfd-b471-7bd560e1df45",
+   "fill": 28.55,
+   "stop": 28.65,
+   "filled_qty": 47
+  },
+  "ERAS": {
+   "side": -1,
+   "qty": 74,
+   "level": 18.36,
+   "atr": 1.2082285714285708,
+   "entry_id": "20938cbd-89d1-426e-8b04-02968d80f6bf",
+   "stop_id": null,
+   "fill": null
+  },
+  "AESI": {
+   "side": -1,
+   "qty": 231,
+   "level": 5.9,
+   "atr": 0.6224999999999999,
+   "entry_id": "ebe5526d-92cc-4f2e-8cb7-ae897cdb1bab",
+   "stop_id": null,
+   "fill": null
+  }
+ },
+ "picked": true,
+ "done": true,
+ "restarts": {},
+ "picks": [
+  {
+   "symbol": "LTH",
+   "side": 1,
+   "high": 46.55,
+   "low": 45.96,
+   "atr": 1.5375071428571434,
+   "rvol": 64.66,
+   "qty": 29
+  },
+  {
+   "symbol": "BKV",
+   "side": -1,
+   "high": 12.67,
+   "low": 12.025,
+   "atr": 1.1039285714285718,
+   "rvol": 24.01,
+   "qty": 113
+  },
+  {
+   "symbol": "COGT",
+   "side": -1,
+   "high": 26.91,
+   "low": 25.675,
+   "atr": 2.1860785714285713,
+   "rvol": 15.27,
+   "qty": 53
+  },
+  {
+   "symbol": "CWK",
+   "side": 1,
+   "high": 13.915,
+   "low": 13.88,
+   "atr": 0.5023571428571428,
+   "rvol": 14.92,
+   "qty": 98
+  },
+  {
+   "symbol": "RRC",
+   "side": 1,
+   "high": 50.19,
+   "low": 49.82,
+   "atr": 1.453571428571428,
+   "rvol": 11.65,
+   "qty": 27
+  },
+  {
+   "symbol": "CYTK",
+   "side": -1,
+   "high": 57.57,
+   "low": 55.42,
+   "atr": 2.648250000000001,
+   "rvol": 10.37,
+   "qty": 24
+  },
+  {
+   "symbol": "AVTR",
+   "side": -1,
+   "high": 14.62,
+   "low": 14.34,
+   "atr": 0.5368571428571433,
+   "rvol": 10.1,
+   "qty": 95
+  },
+  {
+   "symbol": "OLLI",
+   "side": 1,
+   "high": 89.115,
+   "low": 86.46,
+   "atr": 4.325507142857146,
+   "rvol": 10.0,
+   "qty": 15
+  },
+  {
+   "symbol": "CUBE",
+   "side": -1,
+   "high": 45.03,
+   "low": 44.85,
+   "atr": 0.7886571428571431,
+   "rvol": 9.69,
+   "qty": 30
+  },
+  {
+   "symbol": "JEF",
+   "side": -1,
+   "high": 42.34,
+   "low": 42.265,
+   "atr": 1.606928571428572,
+   "rvol": 9.13,
+   "qty": 32
+  },
+  {
+   "symbol": "SAIL",
+   "side": -1,
+   "high": 26.09,
+   "low": 24.925,
+   "atr": 1.8925214285714278,
+   "rvol": 8.32,
+   "qty": 54
+  },
+  {
+   "symbol": "SUNB",
+   "side": 1,
+   "high": 84.02,
+   "low": 82.52,
+   "atr": 3.09642857142857,
+   "rvol": 8.28,
+   "qty": 16
+  },
+  {
+   "symbol": "T",
+   "side": 1,
+   "high": 22.11,
+   "low": 21.765,
+   "atr": 0.5583928571428574,
+   "rvol": 7.82,
+   "qty": 61
+  },
+  {
+   "symbol": "CNM",
+   "side": 1,
+   "high": 39.07,
+   "low": 38.13,
+   "atr": 1.6498785714285715,
+   "rvol": 7.53,
+   "qty": 34
+  },
+  {
+   "symbol": "DHT",
+   "side": -1,
+   "high": 22.44,
+   "low": 21.91,
+   "atr": 0.8276571428571431,
+   "rvol": 7.51,
+   "qty": 62
+  },
+  {
+   "symbol": "GDDY",
+   "side": -1,
+   "high": 101.24,
+   "low": 99.45,
+   "atr": 4.848692857142855,
+   "rvol": 7.08,
+   "qty": 13
+  },
+  {
+   "symbol": "BAX",
+   "side": -1,
+   "high": 26.955,
+   "low": 26.86,
+   "atr": 0.9162357142857144,
+   "rvol": 7.06,
+   "qty": 50
+  },
+  {
+   "symbol": "IVZ",
+   "side": -1,
+   "high": 28.81,
+   "low": 28.56,
+   "atr": 1.0352714285714275,
+   "rvol": 6.81,
+   "qty": 47
+  },
+  {
+   "symbol": "ERAS",
+   "side": -1,
+   "high": 18.83,
+   "low": 18.365,
+   "atr": 1.2082285714285708,
+   "rvol": 6.71,
+   "qty": 74
+  },
+  {
+   "symbol": "AESI",
+   "side": -1,
+   "high": 6.115,
+   "low": 5.9,
+   "atr": 0.6224999999999999,
+   "rvol": 6.47,
+   "qty": 231
+  }
+ ],
+ "budget": 27314.595,
+ "refused": [
+  "CWK",
+  "RRC",
+  "OLLI",
+  "CUBE",
+  "JEF",
+  "SUNB",
+  "CNM",
+  "GDDY"
+ ],
+ "halted": true,
+ "finished": true
 }

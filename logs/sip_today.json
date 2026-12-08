@@ -1,113 +1,162 @@
 {
- "day": "2026-12-04",
+ "day": "2026-12-08",
  "mode": "trade",
  "results": [
   {
-   "symbol": "AI",
+   "symbol": "SAIL",
    "side": -1,
-   "level": 6.9,
-   "fill": 6.899394,
+   "level": 24.93,
+   "fill": null,
    "triggered": true,
-   "pnl": -17.94,
-   "slippage_bps": 0.88
+   "pnl": 0.12,
+   "slippage_bps": null
   },
   {
-   "symbol": "RPRX",
-   "side": 1,
-   "level": 73.18,
-   "fill": 73.185,
+   "symbol": "IVZ",
+   "side": -1,
+   "level": 28.56,
+   "fill": 28.55,
    "triggered": true,
-   "pnl": -2.97,
-   "slippage_bps": 0.68
+   "pnl": -2.82,
+   "slippage_bps": 3.5
   },
   {
-   "symbol": "VRSN",
-   "side": 1,
-   "level": 338.01,
-   "fill": 339.24,
+   "symbol": "CYTK",
+   "side": -1,
+   "level": 55.42,
+   "fill": 55.784583,
    "triggered": true,
-   "pnl": -3.96,
-   "slippage_bps": 36.39
+   "pnl": 2.34,
+   "slippage_bps": -65.79
   },
   {
-   "symbol": "INGM",
-   "side": 1,
-   "level": 27.45,
-   "fill": 27.55,
+   "symbol": "AESI",
+   "side": -1,
+   "level": 5.9,
+   "fill": null,
    "triggered": true,
-   "pnl": -8.9,
-   "slippage_bps": 36.43
+   "pnl": -2.48,
+   "slippage_bps": null
   },
   {
-   "symbol": "S",
-   "side": 1,
-   "level": 31.75,
-   "fill": 31.82,
+   "symbol": "ERAS",
+   "side": -1,
+   "level": 18.36,
+   "fill": null,
    "triggered": true,
-   "pnl": -9.03,
-   "slippage_bps": 22.05
+   "pnl": -27.38,
+   "slippage_bps": null
   },
   {
-   "symbol": "GWRE",
-   "side": 1,
-   "level": 148.2,
-   "fill": 149.25,
+   "symbol": "COGT",
+   "side": -1,
+   "level": 25.68,
+   "fill": null,
    "triggered": true,
-   "pnl": -18.33,
-   "slippage_bps": 70.85
+   "pnl": 0.04,
+   "slippage_bps": null
   },
   {
-   "symbol": "AKAM",
-   "side": 1,
-   "level": 107.39,
-   "fill": 107.62,
+   "symbol": "BAX",
+   "side": -1,
+   "level": 26.86,
+   "fill": null,
    "triggered": true,
-   "pnl": -6.48,
-   "slippage_bps": 21.42
+   "pnl": -2.5,
+   "slippage_bps": null
   },
   {
-   "symbol": "DOCU",
-   "side": 1,
-   "level": 91.95,
-   "fill": 92.466429,
+   "symbol": "GDDY",
+   "side": -1,
+   "level": 99.45,
+   "fill": 99.3,
    "triggered": true,
-   "pnl": -5.83,
-   "slippage_bps": 56.16
+   "pnl": -13.0,
+   "slippage_bps": 15.08
   },
   {
-   "symbol": "TTD",
+   "symbol": "CNM",
    "side": 1,
-   "level": 16.24,
-   "fill": 16.237143,
+   "level": 39.07,
+   "fill": 39.11,
    "triggered": true,
-   "pnl": -9.84,
-   "slippage_bps": -1.76
+   "pnl": -7.82,
+   "slippage_bps": 10.24
+  },
+  {
+   "symbol": "SUNB",
+   "side": 1,
+   "level": 84.02,
+   "fill": 84.47,
+   "triggered": true,
+   "pnl": -6.4,
+   "slippage_bps": 53.56
+  },
+  {
+   "symbol": "JEF",
+   "side": -1,
+   "level": 42.27,
+   "fill": 42.0,
+   "triggered": true,
+   "pnl": -7.04,
+   "slippage_bps": 63.88
+  },
+  {
+   "symbol": "CUBE",
+   "side": -1,
+   "level": 44.85,
+   "fill": 44.66,
+   "triggered": true,
+   "pnl": -5.4,
+   "slippage_bps": 42.36
+  },
+  {
+   "symbol": "OLLI",
+   "side": 1,
+   "level": 89.11,
+   "fill": 89.96,
+   "triggered": true,
+   "pnl": -9.15,
+   "slippage_bps": 95.39
+  },
+  {
+   "symbol": "RRC",
+   "side": 1,
+   "level": 50.19,
+   "fill": 50.41,
+   "triggered": true,
+   "pnl": -4.05,
+   "slippage_bps": 43.83
+  },
+  {
+   "symbol": "CWK",
+   "side": 1,
+   "level": 13.91,
+   "fill": 14.09,
+   "triggered": true,
+   "pnl": -15.68,
+   "slippage_bps": 129.4
   }
  ],
- "budget": 27356.365,
+ "budget": 27314.595,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 9.19,
-  "real_days": 5,
-  "real_total_pct": -0.89
+  "slippage_bps": 11.78,
+  "real_days": 6,
+  "real_total_pct": -1.26
  },
  "refused": [
-  "PRVA",
-  "TRVI",
-  "NRG",
-  "Z",
-  "SAIL",
-  "PCOR",
-  "COO",
-  "VRSK",
-  "VEEV",
-  "AKAM",
-  "GWRE",
-  "INGM",
-  "VRSN"
+  "CWK",
+  "RRC",
+  "OLLI",
+  "CUBE",
+  "JEF",
+  "SUNB",
+  "CNM",
+  "GDDY"
  ]
 }
