@@ -178,25 +178,18 @@ def plan_sizes(picks: pd.DataFrame, budget: float, stop_atr: float) -> pd.Series
 # --------------------------------------------------------------- orders ----
 def place_entries(c, picks, sizes, st):
     from alpaca.trading.enums import OrderSide, TimeInForce
-    from alpaca.trading.requests import MarketOrderRequest, StopOrderRequest
+    from alpaca.trading.requests import StopOrderRequest
     for (sym, r), qty in zip(picks.iterrows(), sizes):
         if qty < 1:
             continue
         level = round(float(r["high"] if r["side"] == 1 else r["low"]), 2)
         side = OrderSide.BUY if r["side"] == 1 else OrderSide.SELL
         try:
-            try:
-                o = c.submit_order(StopOrderRequest(symbol=sym, qty=int(qty), side=side,
-                                                    time_in_force=TimeInForce.DAY, stop_price=level))
-            except Exception as e:
-                # The price already broke through the level before the order went in, so Alpaca
-                # refuses the stop ("stop price must be greater/less than current price"). The
-                # tested rule (simulate()) enters such a breakout at the market, so do the same.
-                if "stop price must be" not in str(e):
-                    raise
-                log.info("  bot #9 %s already past its level %.2f - entering at market", sym, level)
-                o = c.submit_order(MarketOrderRequest(symbol=sym, qty=int(qty), side=side,
-                                                      time_in_force=TimeInForce.DAY))
+            # If the price is already past the level, Alpaca refuses the stop and the stock is
+            # skipped. (Entering at market instead was tried on Dec 8: the stop-loss right next
+            # to the level was then already passed too, so every such trade closed at a loss.)
+            o = c.submit_order(StopOrderRequest(symbol=sym, qty=int(qty), side=side,
+                                                time_in_force=TimeInForce.DAY, stop_price=level))
             st["orders"][sym] = {"side": int(r["side"]), "qty": int(qty), "level": level,
                                  "atr": float(r["atr"]), "entry_id": str(o.id), "stop_id": None,
                                  "fill": None}
@@ -425,7 +418,17 @@ def session(watch_flag=False):
             try:
                 manage(c, st, p["stop_atr"])
                 pnl = live.own_day_pnl(c, day, mine)
-                if st.get("budget") and pnl <= -config.SIP_DAILY_STOP_PCT * st["budget"]:
+                breach = bool(st.get("budget")) and pnl <= -config.SIP_DAILY_STOP_PCT * st["budget"]
+                # One bad reading is not enough: right after a burst of fills Alpaca's position
+                # list can lag behind, which on Dec 8 showed -$5,048 for a real -$101 and shut
+                # the bot down for the day. Act only if the next check (~20s later) agrees.
+                if breach and not st.get("loss_seen"):
+                    st["loss_seen"] = True
+                    log.warning("Bot #9 loss reading %.2f is past the daily stop - re-checking before acting.", pnl)
+                    breach = False
+                elif not breach:
+                    st.pop("loss_seen", None)
+                if breach:
                     log.warning("Bot #9 daily loss stop hit (%.2f): closing its trades for today.", pnl)
                     warn_left(flatten(c, "daily loss stop"), "to close for the daily loss stop")
                     st.update(done=True, halted=True)

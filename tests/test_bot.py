@@ -395,8 +395,8 @@ scg.price["ZZZA"] = 51.40
 stg = {"day": DAY9, "orders": {}, "picked": True, "done": False}
 sip.place_entries(scg, picks, sizes, stg)
 og = list(scg.orders.values())
-ok(len(og) == 1 and og[0].stop_price is None and "ZZZA" in stg["orders"] and not stg.get("refused"),
-   "breakout already past its level: entered at market, not skipped (bug of Nov 30)")
+ok(len(og) == 0 and "ZZZA" not in stg["orders"] and stg.get("refused") == ["ZZZA"],
+   "breakout already past its level: skipped, no market entry (market entries lost on Dec 8)")
 sc.fill("ZZZA", 51.02)
 sip.manage(sc, st9, 0.10)
 stops = [x for x in sc.orders.values() if x.side.value == "sell"]
@@ -492,6 +492,34 @@ ok(t3["mode"] == "trade" and [r["symbol"] for r in t3["results"]] == ["ZZZA"], "
 ok(any(o.side.value == "sell" and o.symbol == "ZZZA" for o in sc3.orders.values()),
    "real day: stop-loss placed after the entry filled")
 ok("ZZZA" in sc3.closed and sc3.pos == {"SPY": 10}, "real day: closed before the bell, bot #8's SPY untouched")
+
+# daily loss stop: one false bad reading (Dec 8: -$5,048 for a real -$101) must not shut the bot;
+# two bad readings in a row must.
+real_pnl = live.own_day_pnl
+
+
+def loss_day(readings):
+    sip.save_json(sip.STATE, {})
+    sc5 = SipClient()
+    live.client = lambda: sc5
+    seq = list(readings)
+    live.own_day_pnl = lambda c, day, mine: seq.pop(0) if seq else 0.0
+    n = {"i": 0}
+
+    def clk():
+        n["i"] += 1
+        t = ny9.replace(hour=9, minute=36) if n["i"] <= len(readings) + 1 else ny9.replace(hour=15, minute=50)
+        return clock(True, t, ny9 + timedelta(days=1), ny9.replace(hour=16))
+    sc5.get_clock = clk
+    sip.session()
+    return json.loads(sip.STATE.read_text())
+
+
+s_once = loss_day([-5047.83, -101.0, -101.0])
+ok(not s_once.get("halted"), "one false loss reading: re-checked, bot keeps trading (bug of Dec 8)")
+s_twice = loss_day([-5047.83, -5047.83])
+ok(s_twice.get("halted") is True, "two bad loss readings in a row: daily loss stop closes the bot")
+live.own_day_pnl = real_pnl
 
 # market closed with a leftover of bot #9's -> a session run sweeps it (never over a weekend)
 sip.save_json(sip.STATE, {})
