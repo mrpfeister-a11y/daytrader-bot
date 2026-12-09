@@ -1,111 +1,81 @@
 {
- "day": "2026-12-08",
- "made": "2026-12-08T21:01:00+00:00",
+ "day": "2026-12-09",
+ "made": "2026-12-09T21:01:00+00:00",
  "account": {
-  "equity": 54527.97,
-  "day_usd": -101.22,
-  "day_pct": -0.1853,
-  "total_usd": -321.12,
-  "total_pct": -0.5855
+  "equity": 54446.56,
+  "day_usd": -81.01,
+  "day_pct": -0.1486,
+  "total_usd": -402.53,
+  "total_pct": -0.7339
  },
  "bot8": {
-  "budget": 27314.6,
+  "budget": 27263.78,
   "mode": "trade",
   "day_usd": 0.0,
   "day_pct": 0.0,
   "total_usd": 24.71,
-  "total_pct": 0.0905,
+  "total_pct": 0.0906,
   "checks": 25,
   "problems": [
-   "bot #9: Alpaca refused 8 order(s)"
+   "bot #9: Alpaca refused 11 order(s)"
   ],
   "trades": []
  },
  "bot9": {
-  "budget": 27314.6,
+  "budget": 27263.78,
   "mode": "trade",
-  "day_usd": -101.22,
-  "day_pct": -0.3706,
-  "total_usd": -199.27,
-  "total_pct": -0.7295,
-  "picked": 15,
-  "triggered": 15,
-  "won": 3,
+  "day_usd": -81.01,
+  "day_pct": -0.2971,
+  "total_usd": -280.28,
+  "total_pct": -1.028,
+  "picked": 9,
+  "triggered": 9,
+  "won": 0,
   "results": [
    {
-    "symbol": "CYTK",
-    "side": "short",
-    "pnl": 2.34
-   },
-   {
-    "symbol": "SAIL",
-    "side": "short",
-    "pnl": 0.12
-   },
-   {
-    "symbol": "COGT",
-    "side": "short",
-    "pnl": 0.04
-   },
-   {
-    "symbol": "AESI",
-    "side": "short",
-    "pnl": -2.48
-   },
-   {
-    "symbol": "BAX",
-    "side": "short",
-    "pnl": -2.5
-   },
-   {
-    "symbol": "IVZ",
-    "side": "short",
-    "pnl": -2.82
-   },
-   {
-    "symbol": "RRC",
+    "symbol": "PNC",
     "side": "buy",
-    "pnl": -4.05
+    "pnl": -3.9
    },
    {
-    "symbol": "CUBE",
-    "side": "short",
+    "symbol": "TFC",
+    "side": "buy",
+    "pnl": -3.9
+   },
+   {
+    "symbol": "MTG",
+    "side": "buy",
+    "pnl": -4.08
+   },
+   {
+    "symbol": "FIS",
+    "side": "buy",
     "pnl": -5.4
    },
    {
-    "symbol": "SUNB",
-    "side": "buy",
-    "pnl": -6.4
-   },
-   {
-    "symbol": "JEF",
+    "symbol": "LULU",
     "side": "short",
-    "pnl": -7.04
+    "pnl": -7.53
    },
    {
-    "symbol": "CNM",
+    "symbol": "NAVN",
     "side": "buy",
-    "pnl": -7.82
+    "pnl": -8.58
    },
    {
-    "symbol": "OLLI",
+    "symbol": "MWH",
     "side": "buy",
-    "pnl": -9.15
+    "pnl": -13.44
    },
    {
-    "symbol": "GDDY",
-    "side": "short",
-    "pnl": -13.0
-   },
-   {
-    "symbol": "CWK",
+    "symbol": "AVAV",
     "side": "buy",
-    "pnl": -15.68
+    "pnl": -16.2
    },
    {
-    "symbol": "ERAS",
-    "side": "short",
-    "pnl": -27.38
+    "symbol": "CE",
+    "side": "buy",
+    "pnl": -17.98
    }
   ]
  }
