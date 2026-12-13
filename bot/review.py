@@ -255,6 +255,18 @@ def bot9_section(day: str, t9: dict, hist: dict) -> tuple:
     return "\n\n".join(x for x in lines if x is not None), bad
 
 
+def add_missed_days(sip_hist: dict) -> None:
+    """Bot #9's own log has every real day. Days whose shared report was late or missing (Dec 2 and
+    Dec 4) never got into the running total, so "since start" looked better than it was."""
+    try:
+        days = json.loads((config.LOG_DIR / "sip_learned.json").read_text(encoding="utf-8")).get("days", {})
+    except (OSError, ValueError):
+        return
+    for d, v in days.items():
+        if v.get("mode") == "trade":
+            sip_hist.setdefault(d, round(float(v["pnl"]), 2))
+
+
 def daily_report(c, bundle, st: dict, day: str) -> tuple:
     """Returns (title, markdown, urgent)."""
     acct = c.get_account()
@@ -299,6 +311,7 @@ def daily_report(c, bundle, st: dict, day: str) -> tuple:
     if t9.get("mode") == "trade":
         pnl9 = live.own_day_pnl(c, day, sip_mine)
         hist["sip"][day] = round(pnl9, 2)
+    add_missed_days(hist["sip"])
     out = []
     out.append(f"💰 **Whole account** (both bots): today {_fmt(acct_day_pct, day_usd)} · "
                f"since start {_fmt(tot_pct, tot_usd)}")

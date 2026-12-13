@@ -467,6 +467,13 @@ ok(t9["mode"] == "practice" and t9["day"] == DAY9, "practice results saved for t
 sec, bad = review.bot9_section(DAY9, t9, {"dt": {}, "sip": {}})
 ok("PRACTICE" in sec and "Bot #9" in sec, "shared daily report has a bot #9 section")
 config.SIP_TRADE_FROM = "2026-11-27"
+(config.LOG_DIR / "sip_learned.json").write_text(json.dumps({"days": {
+    "2026-11-25": {"mode": "practice", "pnl": -116.31}, "2026-12-02": {"mode": "trade", "pnl": -62.06},
+    "2026-12-03": {"mode": "trade", "pnl": -9.0}}}))
+h9 = {"2026-12-03": -9.86}
+review.add_missed_days(h9)
+ok(h9 == {"2026-12-03": -9.86, "2026-12-02": -62.06},
+   "bot #9 total: a day with a missed report is counted, practice days are not")
 
 # a full REAL trading day (fake account): entry -> fill -> stop-loss -> closed before the bell
 sip.save_json(sip.STATE, {})
