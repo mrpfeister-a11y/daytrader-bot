@@ -7,8 +7,10 @@
    "level": 21.15,
    "atr": 0.6617857142857139,
    "entry_id": "6b9d71de-3e3f-4cdb-9207-5581d506d067",
-   "stop_id": null,
-   "fill": null
+   "stop_id": "891d29a2-e6bc-424e-81d2-f6333cf6b310",
+   "fill": 21.15,
+   "stop": 21.22,
+   "filled_qty": 64
   },
   "BA": {
    "side": -1,
@@ -74,7 +76,7 @@
   }
  },
  "picked": true,
- "done": false,
+ "done": true,
  "restarts": {},
  "picks": [
   {
@@ -273,5 +275,6 @@
   "TTAN",
   "AFL",
   "FBIN"
- ]
+ ],
+ "finished": true
 }

@@ -1,111 +1,77 @@
 {
- "day": "2026-12-09",
+ "day": "2026-12-14",
  "mode": "trade",
  "results": [
   {
-   "symbol": "PNC",
-   "side": 1,
-   "level": 210.78,
-   "fill": 211.07,
-   "triggered": true,
-   "pnl": -3.9,
-   "slippage_bps": 13.76
-  },
-  {
-   "symbol": "TFC",
-   "side": 1,
-   "level": 45.27,
-   "fill": 45.29,
-   "triggered": true,
-   "pnl": -3.9,
-   "slippage_bps": 4.42
-  },
-  {
-   "symbol": "MTG",
-   "side": 1,
-   "level": 26.61,
-   "fill": 26.63,
-   "triggered": true,
-   "pnl": -4.08,
-   "slippage_bps": 7.52
-  },
-  {
-   "symbol": "FIS",
-   "side": 1,
-   "level": 25.18,
-   "fill": 25.2,
-   "triggered": true,
-   "pnl": -5.4,
-   "slippage_bps": 7.94
-  },
-  {
-   "symbol": "CE",
-   "side": 1,
-   "level": 46.48,
-   "fill": 46.72,
-   "triggered": true,
-   "pnl": -17.98,
-   "slippage_bps": 51.64
-  },
-  {
-   "symbol": "NAVN",
-   "side": 1,
-   "level": 34.8,
-   "fill": 34.85,
-   "triggered": true,
-   "pnl": -8.58,
-   "slippage_bps": 14.37
-  },
-  {
-   "symbol": "AVAV",
-   "side": 1,
-   "level": 131.56,
-   "fill": 132.4,
-   "triggered": true,
-   "pnl": -16.2,
-   "slippage_bps": 63.85
-  },
-  {
-   "symbol": "LULU",
+   "symbol": "SLS",
    "side": -1,
-   "level": 93.0,
-   "fill": 92.85,
+   "level": 14.43,
+   "fill": 14.43,
    "triggered": true,
-   "pnl": -7.53,
-   "slippage_bps": 16.13
+   "pnl": 12.22,
+   "slippage_bps": -0.0
   },
   {
-   "symbol": "MWH",
-   "side": 1,
-   "level": 27.83,
-   "fill": 27.88,
+   "symbol": "MGY",
+   "side": -1,
+   "level": 21.15,
+   "fill": 21.15,
    "triggered": true,
-   "pnl": -13.44,
-   "slippage_bps": 17.97
+   "pnl": 5.12,
+   "slippage_bps": -0.0
+  },
+  {
+   "symbol": "BRBR",
+   "side": 1,
+   "level": 16.72,
+   "fill": 16.73,
+   "triggered": true,
+   "pnl": -8.11,
+   "slippage_bps": 5.98
+  },
+  {
+   "symbol": "CME",
+   "side": -1,
+   "level": 314.4,
+   "fill": 314.16,
+   "triggered": true,
+   "pnl": -3.16,
+   "slippage_bps": 7.63
+  },
+  {
+   "symbol": "TRLV",
+   "side": -1,
+   "level": 9.15,
+   "fill": 9.13,
+   "triggered": true,
+   "pnl": -13.32,
+   "slippage_bps": 21.86
   }
  ],
- "budget": 27263.785,
+ "budget": 27223.15,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 12.79,
-  "real_days": 7,
-  "real_total_pct": -1.56
+  "slippage_bps": 11.78,
+  "real_days": 8,
+  "real_total_pct": -1.58
  },
  "refused": [
-  "DPC",
-  "MAIR",
-  "NE",
-  "ZIP",
-  "PNW",
-  "INCY",
+  "CRSP",
+  "BMY",
+  "VNOM",
+  "VSAT",
+  "NOG",
+  "NBIX",
+  "SBUX",
   "PRM",
-  "AVAV",
-  "NAVN",
-  "CE",
-  "PNC"
+  "MGNI",
+  "HOG",
+  "TTAN",
+  "AFL",
+  "FBIN"
  ]
 }
