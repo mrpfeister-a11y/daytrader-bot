@@ -40,8 +40,10 @@
    "level": 127.58,
    "atr": 4.290349999999997,
    "entry_id": "edd4050d-6c59-4277-a83a-e336687b750c",
-   "stop_id": null,
-   "fill": null
+   "stop_id": "f0e3b775-c43f-45fc-8c59-062ade8d02b9",
+   "fill": 127.59,
+   "stop": 127.16,
+   "filled_qty": 10
   },
   "RLAY": {
    "side": 1,
@@ -66,7 +68,7 @@
   }
  },
  "picked": true,
- "done": false,
+ "done": true,
  "restarts": {},
  "picks": [
   {
@@ -267,5 +269,6 @@
   "CMS",
   "IMNM",
   "RLAY"
- ]
+ ],
+ "finished": true
 }

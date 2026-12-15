@@ -1,54 +1,63 @@
 {
- "day": "2026-12-14",
+ "day": "2026-12-15",
  "mode": "trade",
  "results": [
   {
-   "symbol": "SLS",
-   "side": -1,
-   "level": 14.43,
-   "fill": 14.43,
-   "triggered": true,
-   "pnl": 12.22,
-   "slippage_bps": -0.0
-  },
-  {
-   "symbol": "MGY",
-   "side": -1,
-   "level": 21.15,
-   "fill": 21.15,
-   "triggered": true,
-   "pnl": 5.12,
-   "slippage_bps": -0.0
-  },
-  {
-   "symbol": "BRBR",
+   "symbol": "RYTM",
    "side": 1,
-   "level": 16.72,
-   "fill": 16.73,
+   "level": 127.58,
+   "fill": 127.59,
    "triggered": true,
-   "pnl": -8.11,
-   "slippage_bps": 5.98
+   "pnl": -0.1,
+   "slippage_bps": 0.78
   },
   {
-   "symbol": "CME",
-   "side": -1,
-   "level": 314.4,
-   "fill": 314.16,
+   "symbol": "DKNG",
+   "side": 1,
+   "level": 16.15,
+   "fill": 16.16,
    "triggered": true,
-   "pnl": -3.16,
-   "slippage_bps": 7.63
+   "pnl": -7.56,
+   "slippage_bps": 6.19
   },
   {
-   "symbol": "TRLV",
-   "side": -1,
-   "level": 9.15,
-   "fill": 9.13,
+   "symbol": "TRV",
+   "side": 1,
+   "level": 376.68,
+   "fill": 376.72,
    "triggered": true,
-   "pnl": -13.32,
-   "slippage_bps": 21.86
+   "pnl": -2.85,
+   "slippage_bps": 1.06
+  },
+  {
+   "symbol": "LYB",
+   "side": 1,
+   "level": 47.02,
+   "fill": 47.1,
+   "triggered": true,
+   "pnl": -5.32,
+   "slippage_bps": 17.01
+  },
+  {
+   "symbol": "RLAY",
+   "side": 1,
+   "level": 22.75,
+   "fill": 22.78,
+   "triggered": true,
+   "pnl": -8.26,
+   "slippage_bps": 13.19
+  },
+  {
+   "symbol": "ERAS",
+   "side": 1,
+   "level": 18.03,
+   "fill": 18.07,
+   "triggered": true,
+   "pnl": -12.75,
+   "slippage_bps": 22.19
   }
  ],
- "budget": 27223.15,
+ "budget": 27219.45,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
@@ -56,22 +65,24 @@
  "leverage": 1.0,
  "learned": {
   "slippage_bps": 11.78,
-  "real_days": 8,
-  "real_total_pct": -1.58
+  "real_days": 9,
+  "real_total_pct": -1.72
  },
  "refused": [
-  "CRSP",
-  "BMY",
-  "VNOM",
-  "VSAT",
-  "NOG",
-  "NBIX",
-  "SBUX",
-  "PRM",
-  "MGNI",
-  "HOG",
-  "TTAN",
-  "AFL",
-  "FBIN"
+  "CNK",
+  "CNM",
+  "SYY",
+  "PEG",
+  "PTEN",
+  "EIX",
+  "FTV",
+  "WM",
+  "ESI",
+  "PFE",
+  "DNLI",
+  "VRSN",
+  "CMS",
+  "IMNM",
+  "RLAY"
  ]
 }
