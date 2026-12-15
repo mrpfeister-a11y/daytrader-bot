@@ -1,15 +1,15 @@
 {
- "day": "2026-12-14",
- "made": "2026-12-14T21:01:00+00:00",
+ "day": "2026-12-15",
+ "made": "2026-12-15T21:01:00+00:00",
  "account": {
-  "equity": 54439.05,
-  "day_usd": -7.25,
-  "day_pct": -0.0133,
-  "total_usd": -410.04,
-  "total_pct": -0.7476
+  "equity": 54402.06,
+  "day_usd": -36.84,
+  "day_pct": -0.0677,
+  "total_usd": -447.03,
+  "total_pct": -0.815
  },
  "bot8": {
-  "budget": 27223.15,
+  "budget": 27219.45,
   "mode": "trade",
   "day_usd": 0.0,
   "day_pct": 0.0,
@@ -17,45 +17,50 @@
   "total_pct": 0.0908,
   "checks": 25,
   "problems": [
-   "bot #9: Alpaca refused 13 order(s)"
+   "bot #9: Alpaca refused 15 order(s)"
   ],
   "trades": []
  },
  "bot9": {
-  "budget": 27223.15,
+  "budget": 27219.45,
   "mode": "trade",
-  "day_usd": -7.25,
-  "day_pct": -0.0266,
-  "total_usd": -432.87,
-  "total_pct": -1.5901,
-  "picked": 5,
-  "triggered": 5,
-  "won": 2,
+  "day_usd": -36.84,
+  "day_pct": -0.1353,
+  "total_usd": -469.71,
+  "total_pct": -1.7256,
+  "picked": 6,
+  "triggered": 6,
+  "won": 0,
   "results": [
    {
-    "symbol": "SLS",
-    "side": "short",
-    "pnl": 12.22
-   },
-   {
-    "symbol": "MGY",
-    "side": "short",
-    "pnl": 5.12
-   },
-   {
-    "symbol": "CME",
-    "side": "short",
-    "pnl": -3.16
-   },
-   {
-    "symbol": "BRBR",
+    "symbol": "RYTM",
     "side": "buy",
-    "pnl": -8.11
+    "pnl": -0.1
    },
    {
-    "symbol": "TRLV",
-    "side": "short",
-    "pnl": -13.32
+    "symbol": "TRV",
+    "side": "buy",
+    "pnl": -2.85
+   },
+   {
+    "symbol": "LYB",
+    "side": "buy",
+    "pnl": -5.32
+   },
+   {
+    "symbol": "DKNG",
+    "side": "buy",
+    "pnl": -7.56
+   },
+   {
+    "symbol": "RLAY",
+    "side": "buy",
+    "pnl": -8.26
+   },
+   {
+    "symbol": "ERAS",
+    "side": "buy",
+    "pnl": -12.75
    }
   ]
  }
