@@ -1,88 +1,128 @@
 {
- "day": "2026-12-15",
+ "day": "2026-12-16",
  "mode": "trade",
  "results": [
   {
-   "symbol": "RYTM",
+   "symbol": "HOG",
    "side": 1,
-   "level": 127.58,
-   "fill": 127.59,
+   "level": 27.88,
+   "fill": 27.93,
    "triggered": true,
-   "pnl": -0.1,
-   "slippage_bps": 0.78
+   "pnl": 23.04,
+   "slippage_bps": 17.93
   },
   {
-   "symbol": "DKNG",
+   "symbol": "AXTI",
    "side": 1,
-   "level": 16.15,
-   "fill": 16.16,
+   "level": 34.87,
+   "fill": 34.89,
    "triggered": true,
-   "pnl": -7.56,
-   "slippage_bps": 6.19
+   "pnl": 12.48,
+   "slippage_bps": 5.74
   },
   {
-   "symbol": "TRV",
+   "symbol": "QDEL",
    "side": 1,
-   "level": 376.68,
-   "fill": 376.72,
+   "level": 7.67,
+   "fill": 7.67,
    "triggered": true,
-   "pnl": -2.85,
-   "slippage_bps": 1.06
+   "pnl": -15.93,
+   "slippage_bps": 0.0
   },
   {
-   "symbol": "LYB",
-   "side": 1,
-   "level": 47.02,
-   "fill": 47.1,
+   "symbol": "RKLB",
+   "side": -1,
+   "level": 51.83,
+   "fill": 51.761923,
    "triggered": true,
-   "pnl": -5.32,
-   "slippage_bps": 17.01
+   "pnl": -9.98,
+   "slippage_bps": 13.13
   },
   {
-   "symbol": "RLAY",
+   "symbol": "AMCR",
    "side": 1,
-   "level": 22.75,
-   "fill": 22.78,
+   "level": 40.18,
+   "fill": 40.189091,
    "triggered": true,
-   "pnl": -8.26,
-   "slippage_bps": 13.19
+   "pnl": -3.93,
+   "slippage_bps": 2.26
   },
   {
-   "symbol": "ERAS",
-   "side": 1,
-   "level": 18.03,
-   "fill": 18.07,
+   "symbol": "SEI",
+   "side": -1,
+   "level": 61.63,
+   "fill": 61.46,
    "triggered": true,
-   "pnl": -12.75,
-   "slippage_bps": 22.19
+   "pnl": -14.52,
+   "slippage_bps": 27.58
+  },
+  {
+   "symbol": "MAR",
+   "side": -1,
+   "level": 393.74,
+   "fill": 393.24,
+   "triggered": true,
+   "pnl": -2.97,
+   "slippage_bps": 12.7
+  },
+  {
+   "symbol": "BKNG",
+   "side": 1,
+   "level": 146.74,
+   "fill": 146.904444,
+   "triggered": true,
+   "pnl": -7.69,
+   "slippage_bps": 11.21
+  },
+  {
+   "symbol": "OGE",
+   "side": 1,
+   "level": 49.09,
+   "fill": 49.13,
+   "triggered": true,
+   "pnl": -3.24,
+   "slippage_bps": 8.15
+  },
+  {
+   "symbol": "AG",
+   "side": -1,
+   "level": 10.22,
+   "fill": 10.208947,
+   "triggered": true,
+   "pnl": -8.12,
+   "slippage_bps": 10.82
+  },
+  {
+   "symbol": "XENE",
+   "side": 1,
+   "level": 55.08,
+   "fill": 55.168333,
+   "triggered": true,
+   "pnl": -8.6,
+   "slippage_bps": 16.04
   }
  ],
- "budget": 27219.45,
+ "budget": 27200.945,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 11.78,
-  "real_days": 9,
-  "real_total_pct": -1.72
+  "slippage_bps": 11.5,
+  "real_days": 10,
+  "real_total_pct": -1.86
  },
  "refused": [
-  "CNK",
-  "CNM",
-  "SYY",
-  "PEG",
-  "PTEN",
-  "EIX",
-  "FTV",
-  "WM",
-  "ESI",
-  "PFE",
-  "DNLI",
-  "VRSN",
-  "CMS",
-  "IMNM",
-  "RLAY"
+  "CRTO",
+  "ALKS",
+  "TFC",
+  "ARWR",
+  "XNCR",
+  "BLDR",
+  "HSBC",
+  "OTIS",
+  "XENE",
+  "MAR"
  ]
 }
