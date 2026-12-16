@@ -1,7 +1,329 @@
 {
  "day": "2026-12-16",
- "orders": {},
- "picked": false,
+ "orders": {
+  "XENE": {
+   "side": 1,
+   "qty": 24,
+   "level": 55.08,
+   "atr": 1.2953571428571422,
+   "entry_id": "4b384894-b025-4ed2-bb15-dd90dc2c51ea",
+   "stop_id": "closed-instead",
+   "fill": 55.168333,
+   "filled_qty": 24
+  },
+  "OGE": {
+   "side": 1,
+   "qty": 27,
+   "level": 49.09,
+   "atr": 0.8011642857142866,
+   "entry_id": "bdf81f28-18aa-4917-9114-692e49e61efd",
+   "stop_id": "b53f347d-86fc-4cd7-998a-9d243b8b092a",
+   "fill": 49.13,
+   "stop": 49.05,
+   "filled_qty": 27
+  },
+  "HOG": {
+   "side": 1,
+   "qty": 48,
+   "level": 27.88,
+   "atr": 1.4458214285714284,
+   "entry_id": "ef3d97a2-a426-46ed-a20d-04338cd23a42",
+   "stop_id": "999757df-9b02-4877-95c5-de5797e6f09a",
+   "fill": 27.93,
+   "stop": 27.79,
+   "filled_qty": 48
+  },
+  "MAR": {
+   "side": -1,
+   "qty": 3,
+   "level": 393.74,
+   "atr": 8.697142857142852,
+   "entry_id": "19b05479-ae32-4318-bc9b-36c107d4be1b",
+   "stop_id": "closed-instead",
+   "fill": 393.24,
+   "filled_qty": 3
+  },
+  "AMCR": {
+   "side": 1,
+   "qty": 33,
+   "level": 40.18,
+   "atr": 1.0968571428571419,
+   "entry_id": "8e735b43-a812-4fd2-b2cf-17320a2a545b",
+   "stop_id": "443b0b09-3147-4c17-acdc-1166dca5c9b4",
+   "fill": 40.189091,
+   "stop": 40.08,
+   "filled_qty": 33
+  },
+  "CI": {
+   "side": -1,
+   "qty": 5,
+   "level": 243.35,
+   "atr": 5.9202428571428545,
+   "entry_id": "5ec21c3f-db9d-4739-a91e-1804c98d9361",
+   "stop_id": null,
+   "fill": null
+  },
+  "RKLB": {
+   "side": -1,
+   "qty": 26,
+   "level": 51.83,
+   "atr": 3.8647428571428564,
+   "entry_id": "951ba8d9-7b65-41aa-8184-b7c4f9fd8c84",
+   "stop_id": "4976fdc8-3b24-4459-9966-1ad5c4c8977b",
+   "fill": 51.761923,
+   "stop": 52.15,
+   "filled_qty": 26
+  },
+  "AG": {
+   "side": -1,
+   "qty": 133,
+   "level": 10.22,
+   "atr": 0.6253500000000001,
+   "entry_id": "8a22e257-3e58-4659-b9f4-c2eeb1fae7ef",
+   "stop_id": "9ebadeb1-ed16-4e07-b63e-c4b2bc2a7579",
+   "fill": 10.208947,
+   "stop": 10.27,
+   "filled_qty": 133
+  },
+  "SEI": {
+   "side": -1,
+   "qty": 22,
+   "level": 61.63,
+   "atr": 4.995342857142857,
+   "entry_id": "d123499f-ceb0-46d8-85bd-c51c20ebd8c4",
+   "stop_id": "12105ad4-ba6d-418c-bb8b-f32db457a2cc",
+   "fill": 61.46,
+   "stop": 61.96,
+   "filled_qty": 22
+  },
+  "BKNG": {
+   "side": 1,
+   "qty": 9,
+   "level": 146.74,
+   "atr": 5.6091214285714335,
+   "entry_id": "127a920a-d157-4a5b-8035-3f45f8ec91e2",
+   "stop_id": "21264149-52f2-431b-a0d0-b1882702502d",
+   "fill": 146.904444,
+   "stop": 146.34,
+   "filled_qty": 9
+  },
+  "QDEL": {
+   "side": 1,
+   "qty": 177,
+   "level": 7.67,
+   "atr": 0.8915428571428572,
+   "entry_id": "bb35b316-f756-44de-aa27-c3d1453b320f",
+   "stop_id": "4bd40c0f-f198-4bbd-b997-80ec31cacc2e",
+   "fill": 7.67,
+   "stop": 7.58,
+   "filled_qty": 177
+  },
+  "AXTI": {
+   "side": 1,
+   "qty": 39,
+   "level": 34.87,
+   "atr": 3.771314285714285,
+   "entry_id": "4f42aa42-ea50-4eb1-9fc8-81797aa5f77c",
+   "stop_id": null,
+   "fill": null
+  }
+ },
+ "picked": true,
  "done": false,
- "restarts": {}
+ "restarts": {},
+ "picks": [
+  {
+   "symbol": "CRTO",
+   "side": -1,
+   "high": 26.475,
+   "low": 26.385,
+   "atr": 1.5332714285714282,
+   "rvol": 221.19,
+   "qty": 51
+  },
+  {
+   "symbol": "XENE",
+   "side": 1,
+   "high": 55.08,
+   "low": 52.2,
+   "atr": 1.2953571428571422,
+   "rvol": 81.48,
+   "qty": 24
+  },
+  {
+   "symbol": "OGE",
+   "side": 1,
+   "high": 49.095,
+   "low": 48.93,
+   "atr": 0.8011642857142866,
+   "rvol": 22.27,
+   "qty": 27
+  },
+  {
+   "symbol": "HOG",
+   "side": 1,
+   "high": 27.88,
+   "low": 27.31,
+   "atr": 1.4458214285714284,
+   "rvol": 19.77,
+   "qty": 48
+  },
+  {
+   "symbol": "MAR",
+   "side": -1,
+   "high": 394.95,
+   "low": 393.74,
+   "atr": 8.697142857142852,
+   "rvol": 15.54,
+   "qty": 3
+  },
+  {
+   "symbol": "ALKS",
+   "side": 1,
+   "high": 62.2,
+   "low": 60.55,
+   "atr": 2.0269142857142852,
+   "rvol": 14.47,
+   "qty": 21
+  },
+  {
+   "symbol": "AMCR",
+   "side": 1,
+   "high": 40.18,
+   "low": 39.945,
+   "atr": 1.0968571428571419,
+   "rvol": 13.14,
+   "qty": 33
+  },
+  {
+   "symbol": "TFC",
+   "side": -1,
+   "high": 40.195,
+   "low": 39.97,
+   "atr": 1.2372428571428575,
+   "rvol": 12.84,
+   "qty": 34
+  },
+  {
+   "symbol": "ARWR",
+   "side": 1,
+   "high": 46.49,
+   "low": 45.52,
+   "atr": 2.6071357142857132,
+   "rvol": 10.96,
+   "qty": 29
+  },
+  {
+   "symbol": "XNCR",
+   "side": 1,
+   "high": 38.775,
+   "low": 38.61,
+   "atr": 2.074742857142858,
+   "rvol": 10.12,
+   "qty": 35
+  },
+  {
+   "symbol": "CI",
+   "side": -1,
+   "high": 247.33,
+   "low": 243.35,
+   "atr": 5.9202428571428545,
+   "rvol": 10.11,
+   "qty": 5
+  },
+  {
+   "symbol": "RKLB",
+   "side": -1,
+   "high": 55.56,
+   "low": 51.83,
+   "atr": 3.8647428571428564,
+   "rvol": 9.59,
+   "qty": 26
+  },
+  {
+   "symbol": "BLDR",
+   "side": 1,
+   "high": 47.52,
+   "low": 47.445,
+   "atr": 3.0772500000000016,
+   "rvol": 8.87,
+   "qty": 28
+  },
+  {
+   "symbol": "HSBC",
+   "side": -1,
+   "high": 73.83,
+   "low": 73.595,
+   "atr": 1.5885714285714303,
+   "rvol": 8.81,
+   "qty": 18
+  },
+  {
+   "symbol": "OTIS",
+   "side": 1,
+   "high": 68.57,
+   "low": 68.1,
+   "atr": 1.803207142857142,
+   "rvol": 8.29,
+   "qty": 19
+  },
+  {
+   "symbol": "AG",
+   "side": -1,
+   "high": 10.64,
+   "low": 10.225,
+   "atr": 0.6253500000000001,
+   "rvol": 8.28,
+   "qty": 133
+  },
+  {
+   "symbol": "SEI",
+   "side": -1,
+   "high": 62.51,
+   "low": 61.63,
+   "atr": 4.995342857142857,
+   "rvol": 8.02,
+   "qty": 22
+  },
+  {
+   "symbol": "BKNG",
+   "side": 1,
+   "high": 146.74,
+   "low": 145.255,
+   "atr": 5.6091214285714335,
+   "rvol": 7.65,
+   "qty": 9
+  },
+  {
+   "symbol": "QDEL",
+   "side": 1,
+   "high": 7.665,
+   "low": 7.27,
+   "atr": 0.8915428571428572,
+   "rvol": 7.59,
+   "qty": 177
+  },
+  {
+   "symbol": "AXTI",
+   "side": 1,
+   "high": 34.87,
+   "low": 33.6,
+   "atr": 3.771314285714285,
+   "rvol": 7.38,
+   "qty": 39
+  }
+ ],
+ "budget": 27200.945,
+ "refused": [
+  "CRTO",
+  "ALKS",
+  "TFC",
+  "ARWR",
+  "XNCR",
+  "BLDR",
+  "HSBC",
+  "OTIS",
+  "XENE",
+  "MAR"
+ ]
 }
