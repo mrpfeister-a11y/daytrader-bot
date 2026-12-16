@@ -1,15 +1,15 @@
 {
- "day": "2026-12-15",
- "made": "2026-12-15T21:01:00+00:00",
+ "day": "2026-12-16",
+ "made": "2026-12-16T21:01:01+00:00",
  "account": {
-  "equity": 54402.06,
-  "day_usd": -36.84,
-  "day_pct": -0.0677,
-  "total_usd": -447.03,
-  "total_pct": -0.815
+  "equity": 54362.43,
+  "day_usd": -39.46,
+  "day_pct": -0.0725,
+  "total_usd": -486.66,
+  "total_pct": -0.8873
  },
  "bot8": {
-  "budget": 27219.45,
+  "budget": 27200.94,
   "mode": "trade",
   "day_usd": 0.0,
   "day_pct": 0.0,
@@ -17,50 +17,75 @@
   "total_pct": 0.0908,
   "checks": 25,
   "problems": [
-   "bot #9: Alpaca refused 15 order(s)"
+   "bot #9: Alpaca refused 10 order(s)"
   ],
   "trades": []
  },
  "bot9": {
-  "budget": 27219.45,
+  "budget": 27200.94,
   "mode": "trade",
-  "day_usd": -36.84,
-  "day_pct": -0.1353,
-  "total_usd": -469.71,
-  "total_pct": -1.7256,
-  "picked": 6,
-  "triggered": 6,
-  "won": 0,
+  "day_usd": -39.46,
+  "day_pct": -0.1451,
+  "total_usd": -509.17,
+  "total_pct": -1.8719,
+  "picked": 11,
+  "triggered": 11,
+  "won": 2,
   "results": [
    {
-    "symbol": "RYTM",
+    "symbol": "HOG",
     "side": "buy",
-    "pnl": -0.1
+    "pnl": 23.04
    },
    {
-    "symbol": "TRV",
+    "symbol": "AXTI",
     "side": "buy",
-    "pnl": -2.85
+    "pnl": 12.48
    },
    {
-    "symbol": "LYB",
-    "side": "buy",
-    "pnl": -5.32
+    "symbol": "MAR",
+    "side": "short",
+    "pnl": -2.97
    },
    {
-    "symbol": "DKNG",
+    "symbol": "OGE",
     "side": "buy",
-    "pnl": -7.56
+    "pnl": -3.24
    },
    {
-    "symbol": "RLAY",
+    "symbol": "AMCR",
     "side": "buy",
-    "pnl": -8.26
+    "pnl": -3.93
    },
    {
-    "symbol": "ERAS",
+    "symbol": "BKNG",
     "side": "buy",
-    "pnl": -12.75
+    "pnl": -7.69
+   },
+   {
+    "symbol": "AG",
+    "side": "short",
+    "pnl": -8.12
+   },
+   {
+    "symbol": "XENE",
+    "side": "buy",
+    "pnl": -8.6
+   },
+   {
+    "symbol": "RKLB",
+    "side": "short",
+    "pnl": -9.98
+   },
+   {
+    "symbol": "SEI",
+    "side": "short",
+    "pnl": -14.52
+   },
+   {
+    "symbol": "QDEL",
+    "side": "buy",
+    "pnl": -15.93
    }
   ]
  }
