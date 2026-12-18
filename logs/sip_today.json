@@ -1,114 +1,104 @@
 {
- "day": "2026-12-17",
+ "day": "2026-12-18",
  "mode": "trade",
  "results": [
   {
-   "symbol": "WMG",
+   "symbol": "XP",
    "side": 1,
-   "level": 33.02,
-   "fill": 33.03,
+   "level": 15.75,
+   "fill": 15.76,
    "triggered": true,
-   "pnl": -3.69,
-   "slippage_bps": 3.03
+   "pnl": 6.02,
+   "slippage_bps": 6.35
   },
   {
-   "symbol": "SSNC",
+   "symbol": "RDDT",
+   "side": 1,
+   "level": 108.79,
+   "fill": 108.883333,
+   "triggered": true,
+   "pnl": -6.58,
+   "slippage_bps": 8.58
+  },
+  {
+   "symbol": "HSAI",
+   "side": 1,
+   "level": 15.96,
+   "fill": 15.95,
+   "triggered": true,
+   "pnl": -5.1,
+   "slippage_bps": -6.27
+  },
+  {
+   "symbol": "MBGL",
+   "side": 1,
+   "level": 24.9,
+   "fill": 24.92,
+   "triggered": true,
+   "pnl": -4.32,
+   "slippage_bps": 8.03
+  },
+  {
+   "symbol": "RCL",
+   "side": 1,
+   "level": 316.86,
+   "fill": 317.05,
+   "triggered": true,
+   "pnl": -3.76,
+   "slippage_bps": 6.0
+  },
+  {
+   "symbol": "SYK",
    "side": -1,
-   "level": 77.77,
-   "fill": 77.72,
+   "level": 289.71,
+   "fill": 289.82,
    "triggered": true,
-   "pnl": -3.06,
-   "slippage_bps": 6.43
+   "pnl": -3.88,
+   "slippage_bps": -3.8
   },
   {
-   "symbol": "KMX",
+   "symbol": "VXUS",
    "side": 1,
-   "level": 54.87,
-   "fill": 55.1,
+   "level": 76.61,
+   "fill": 76.612941,
    "triggered": true,
-   "pnl": -10.08,
-   "slippage_bps": 41.92
+   "pnl": -1.75,
+   "slippage_bps": 0.38
   },
   {
-   "symbol": "UNP",
+   "symbol": "KLAR",
    "side": 1,
-   "level": 276.66,
-   "fill": 277.0325,
+   "level": 15.19,
+   "fill": 15.23,
    "triggered": true,
-   "pnl": -3.08,
-   "slippage_bps": 13.46
-  },
-  {
-   "symbol": "PBLS",
-   "side": 1,
-   "level": 35.34,
-   "fill": 35.43,
-   "triggered": true,
-   "pnl": -19.0,
-   "slippage_bps": 25.47
-  },
-  {
-   "symbol": "TWST",
-   "side": -1,
-   "level": 122.52,
-   "fill": 122.08,
-   "triggered": true,
-   "pnl": -10.12,
-   "slippage_bps": 35.91
-  },
-  {
-   "symbol": "ACN",
-   "side": -1,
-   "level": 215.96,
-   "fill": 215.505,
-   "triggered": true,
-   "pnl": -7.11,
-   "slippage_bps": 21.07
-  },
-  {
-   "symbol": "CIFR",
-   "side": 1,
-   "level": 7.51,
-   "fill": 7.562611,
-   "triggered": true,
-   "pnl": -16.56,
-   "slippage_bps": 70.05
-  },
-  {
-   "symbol": "LEN",
-   "side": 1,
-   "level": 67.15,
-   "fill": 67.389,
-   "triggered": true,
-   "pnl": -13.38,
-   "slippage_bps": 35.59
+   "pnl": -7.15,
+   "slippage_bps": 26.33
   }
  ],
- "budget": 27181.055,
+ "budget": 27137.885,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 12.7,
-  "real_days": 11,
-  "real_total_pct": -2.18
+  "slippage_bps": 11.21,
+  "real_days": 12,
+  "real_total_pct": -2.28
  },
  "refused": [
-  "NXT",
-  "LGN",
-  "FLYW",
-  "SG",
-  "DKS",
-  "OC",
-  "KOD",
-  "SBLK",
-  "VLTO",
-  "SRPT",
-  "LEN",
-  "ACN",
-  "TWST",
-  "PBLS"
+  "CRBG",
+  "ARMK",
+  "ESTC",
+  "MGY",
+  "RVLV",
+  "DAL",
+  "NVST",
+  "MSI",
+  "VMC",
+  "TSEM",
+  "SUPN",
+  "GM",
+  "RCL"
  ]
 }
