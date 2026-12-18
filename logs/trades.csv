@@ -5,3 +5,4 @@ time_utc,symbol,side,qty,decision_price,reason,order_id
 2026-11-25T20:30:35.441980+00:00,AMD,close,-3,401.8299865722656,signal changed,
 2026-11-25T20:30:35.512872+00:00,NVDA,close,-9,148.1999969482422,signal changed,
 2026-11-25T20:30:35.585277+00:00,XLK,close,-8,155.00999450683594,signal changed,
+2026-12-18T17:15:34.246242+00:00,NVDA,sell,9,139.02000427246094,new signal,546d039f-f188-46f5-be0a-27e4c905c32b
