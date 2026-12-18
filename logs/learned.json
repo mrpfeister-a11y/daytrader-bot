@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-17",
- "live_guesses": 3,
- "live_hit_rate_pct": 66.7,
- "live_trading_days": 14,
- "live_return_pct": 0.09,
- "slippage_bps_per_side": 5.71,
+ "updated": "2026-12-18",
+ "live_guesses": 12,
+ "live_hit_rate_pct": 41.7,
+ "live_trading_days": 15,
+ "live_return_pct": 0.08,
+ "slippage_bps_per_side": 1.78,
  "kept": 1,
  "contest": {
   "challenger_trained": "2026-12-15T21:25:59.034293+00:00",
-  "days": 2,
+  "days": 3,
   "champ": [
-   0,
-   0,
-   0.0
+   9,
+   3,
+   -190.17
   ],
   "chall": [
    0,

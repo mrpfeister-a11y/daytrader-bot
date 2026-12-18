@@ -1,81 +1,89 @@
 {
- "day": "2026-12-17",
- "made": "2026-12-17T21:01:00+00:00",
+ "day": "2026-12-18",
+ "made": "2026-12-18T21:01:04+00:00",
  "account": {
-  "equity": 54276.03,
-  "day_usd": -86.08,
-  "day_pct": -0.1583,
-  "total_usd": -573.06,
-  "total_pct": -1.0448
+  "equity": 54247.58,
+  "day_usd": -28.19,
+  "day_pct": -0.0519,
+  "total_usd": -601.51,
+  "total_pct": -1.0967
  },
  "bot8": {
-  "budget": 27181.06,
+  "budget": 27137.88,
   "mode": "trade",
-  "day_usd": 0.0,
-  "day_pct": 0.0,
-  "total_usd": 24.71,
-  "total_pct": 0.0909,
+  "day_usd": -1.67,
+  "day_pct": -0.0062,
+  "total_usd": 23.04,
+  "total_pct": 0.0849,
   "checks": 25,
   "problems": [
-   "bot #9: Alpaca refused 14 order(s)"
+   "bot #9: Alpaca refused 13 order(s)"
   ],
-  "trades": []
+  "trades": [
+   {
+    "symbol": "AMD",
+    "orders": 2,
+    "traded": 2054.42,
+    "pnl": 3.02
+   },
+   {
+    "symbol": "NVDA",
+    "orders": 4,
+    "traded": 5014.61,
+    "pnl": -4.69
+   }
+  ]
  },
  "bot9": {
-  "budget": 27181.06,
+  "budget": 27137.88,
   "mode": "trade",
-  "day_usd": -86.08,
-  "day_pct": -0.3167,
-  "total_usd": -595.25,
-  "total_pct": -2.1899,
-  "picked": 9,
-  "triggered": 9,
-  "won": 0,
+  "day_usd": -26.52,
+  "day_pct": -0.0977,
+  "total_usd": -621.77,
+  "total_pct": -2.2912,
+  "picked": 8,
+  "triggered": 8,
+  "won": 1,
   "results": [
    {
-    "symbol": "SSNC",
+    "symbol": "XP",
+    "side": "buy",
+    "pnl": 6.02
+   },
+   {
+    "symbol": "VXUS",
+    "side": "buy",
+    "pnl": -1.75
+   },
+   {
+    "symbol": "RCL",
+    "side": "buy",
+    "pnl": -3.76
+   },
+   {
+    "symbol": "SYK",
     "side": "short",
-    "pnl": -3.06
+    "pnl": -3.88
    },
    {
-    "symbol": "UNP",
+    "symbol": "MBGL",
     "side": "buy",
-    "pnl": -3.08
+    "pnl": -4.32
    },
    {
-    "symbol": "WMG",
+    "symbol": "HSAI",
     "side": "buy",
-    "pnl": -3.69
+    "pnl": -5.1
    },
    {
-    "symbol": "ACN",
-    "side": "short",
-    "pnl": -7.11
-   },
-   {
-    "symbol": "KMX",
+    "symbol": "RDDT",
     "side": "buy",
-    "pnl": -10.08
+    "pnl": -6.58
    },
    {
-    "symbol": "TWST",
-    "side": "short",
-    "pnl": -10.12
-   },
-   {
-    "symbol": "LEN",
+    "symbol": "KLAR",
     "side": "buy",
-    "pnl": -13.38
-   },
-   {
-    "symbol": "CIFR",
-    "side": "buy",
-    "pnl": -16.56
-   },
-   {
-    "symbol": "PBLS",
-    "side": "buy",
-    "pnl": -19.0
+    "pnl": -7.15
    }
   ]
  }

@@ -13,3 +13,4 @@ day,mode,day_pct,guesses,right,avg_gain_bps,slippage_bps
 2026-12-15,trade,0.0,0,0,,
 2026-12-16,trade,0.0,0,0,,
 2026-12-17,trade,0.0,0,0,,
+2026-12-18,trade,-0.0062,9,3,-21.13,-2.14
