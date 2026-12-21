@@ -1,89 +1,81 @@
 {
- "day": "2026-12-18",
- "made": "2026-12-18T21:01:04+00:00",
+ "day": "2026-12-21",
+ "made": "2026-12-21T21:01:01+00:00",
  "account": {
-  "equity": 54247.58,
-  "day_usd": -28.19,
-  "day_pct": -0.0519,
-  "total_usd": -601.51,
-  "total_pct": -1.0967
+  "equity": 54137.24,
+  "day_usd": -110.04,
+  "day_pct": -0.2028,
+  "total_usd": -711.85,
+  "total_pct": -1.2978
  },
  "bot8": {
-  "budget": 27137.88,
+  "budget": 27123.64,
   "mode": "trade",
-  "day_usd": -1.67,
-  "day_pct": -0.0062,
+  "day_usd": 0.0,
+  "day_pct": 0.0,
   "total_usd": 23.04,
   "total_pct": 0.0849,
   "checks": 25,
   "problems": [
    "bot #9: Alpaca refused 13 order(s)"
   ],
-  "trades": [
-   {
-    "symbol": "AMD",
-    "orders": 2,
-    "traded": 2054.42,
-    "pnl": 3.02
-   },
-   {
-    "symbol": "NVDA",
-    "orders": 4,
-    "traded": 5014.61,
-    "pnl": -4.69
-   }
-  ]
+  "trades": []
  },
  "bot9": {
-  "budget": 27137.88,
+  "budget": 27123.64,
   "mode": "trade",
-  "day_usd": -26.52,
-  "day_pct": -0.0977,
-  "total_usd": -621.77,
-  "total_pct": -2.2912,
-  "picked": 8,
-  "triggered": 8,
-  "won": 1,
+  "day_usd": -110.04,
+  "day_pct": -0.4057,
+  "total_usd": -731.81,
+  "total_pct": -2.6981,
+  "picked": 9,
+  "triggered": 9,
+  "won": 0,
   "results": [
    {
-    "symbol": "XP",
+    "symbol": "HLT",
     "side": "buy",
-    "pnl": 6.02
+    "pnl": -2.36
    },
    {
-    "symbol": "VXUS",
-    "side": "buy",
-    "pnl": -1.75
-   },
-   {
-    "symbol": "RCL",
-    "side": "buy",
-    "pnl": -3.76
-   },
-   {
-    "symbol": "SYK",
+    "symbol": "MT",
     "side": "short",
-    "pnl": -3.88
+    "pnl": -3.65
    },
    {
-    "symbol": "MBGL",
-    "side": "buy",
-    "pnl": -4.32
+    "symbol": "ADP",
+    "side": "short",
+    "pnl": -5.19
    },
    {
-    "symbol": "HSAI",
+    "symbol": "TPR",
     "side": "buy",
-    "pnl": -5.1
+    "pnl": -6.61
    },
    {
-    "symbol": "RDDT",
-    "side": "buy",
-    "pnl": -6.58
+    "symbol": "ZETA",
+    "side": "short",
+    "pnl": -7.51
    },
    {
-    "symbol": "KLAR",
+    "symbol": "VKTX",
+    "side": "short",
+    "pnl": -12.32
+   },
+   {
+    "symbol": "ASTS",
     "side": "buy",
-    "pnl": -7.15
+    "pnl": -18.41
+   },
+   {
+    "symbol": "BLLN",
+    "side": "short",
+    "pnl": -20.8
+   },
+   {
+    "symbol": "ADRX",
+    "side": "short",
+    "pnl": -33.19
    }
   ]
  }
