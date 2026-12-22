@@ -1,113 +1,103 @@
 {
- "day": "2026-12-21",
+ "day": "2026-12-22",
  "mode": "trade",
  "results": [
   {
-   "symbol": "HLT",
+   "symbol": "CART",
+   "side": -1,
+   "level": 56.2,
+   "fill": 56.173333,
+   "triggered": true,
+   "pnl": -1.84,
+   "slippage_bps": 4.75
+  },
+  {
+   "symbol": "CWEN",
+   "side": -1,
+   "level": 32.62,
+   "fill": 32.58,
+   "triggered": true,
+   "pnl": -4.1,
+   "slippage_bps": 12.26
+  },
+  {
+   "symbol": "GILD",
    "side": 1,
-   "level": 353.0,
-   "fill": 353.09,
+   "level": 162.61,
+   "fill": 162.63125,
    "triggered": true,
-   "pnl": -2.36,
-   "slippage_bps": 2.55
+   "pnl": -4.17,
+   "slippage_bps": 1.31
   },
   {
-   "symbol": "BLLN",
+   "symbol": "CLS",
    "side": -1,
-   "level": 98.15,
-   "fill": 97.67,
+   "level": 229.11,
+   "fill": 228.62,
    "triggered": true,
-   "pnl": -20.8,
-   "slippage_bps": 48.9
+   "pnl": -12.0,
+   "slippage_bps": 21.39
   },
   {
-   "symbol": "ZETA",
+   "symbol": "GFS",
    "side": -1,
-   "level": 38.64,
-   "fill": 38.604,
+   "level": 37.72,
+   "fill": 37.7,
    "triggered": true,
-   "pnl": -7.51,
-   "slippage_bps": 9.32
+   "pnl": -6.3,
+   "slippage_bps": 5.3
   },
   {
-   "symbol": "MT",
+   "symbol": "VMRK",
    "side": -1,
-   "level": 59.22,
-   "fill": 59.180455,
+   "level": 66.56,
+   "fill": 66.506,
    "triggered": true,
-   "pnl": -3.65,
-   "slippage_bps": 6.68
+   "pnl": -2.85,
+   "slippage_bps": 8.11
   },
   {
-   "symbol": "ADP",
+   "symbol": "PAYX",
    "side": -1,
-   "level": 307.75,
-   "fill": 307.2125,
+   "level": 111.08,
+   "fill": 110.791667,
    "triggered": true,
-   "pnl": -5.19,
-   "slippage_bps": 17.47
+   "pnl": -5.26,
+   "slippage_bps": 25.96
   },
   {
-   "symbol": "ASTS",
-   "side": 1,
-   "level": 34.99,
-   "fill": 35.096052,
-   "triggered": true,
-   "pnl": -18.41,
-   "slippage_bps": 30.31
-  },
-  {
-   "symbol": "VKTX",
+   "symbol": "CRH",
    "side": -1,
-   "level": 30.66,
-   "fill": 30.46,
+   "level": 86.37,
+   "fill": 86.292,
    "triggered": true,
-   "pnl": -12.32,
-   "slippage_bps": 65.23
-  },
-  {
-   "symbol": "TPR",
-   "side": 1,
-   "level": 124.1,
-   "fill": 124.63,
-   "triggered": true,
-   "pnl": -6.61,
-   "slippage_bps": 42.71
-  },
-  {
-   "symbol": "ADRX",
-   "side": -1,
-   "level": 15.13,
-   "fill": 15.09,
-   "triggered": true,
-   "pnl": -33.19,
-   "slippage_bps": 26.44
+   "pnl": -7.17,
+   "slippage_bps": 9.03
   }
  ],
- "budget": 27123.64,
+ "budget": 27068.495,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 11.8,
-  "real_days": 13,
-  "real_total_pct": -2.68
+  "slippage_bps": 11.5,
+  "real_days": 14,
+  "real_total_pct": -2.84
  },
  "refused": [
-  "INIO",
-  "WMG",
-  "HONA",
-  "RMD",
-  "OKLO",
-  "AVAH",
-  "GTX",
-  "MLYS",
-  "REAL",
-  "ADRX",
-  "ASTS",
-  "ADP",
-  "BLLN"
+  "ELF",
+  "PBF",
+  "TTAN",
+  "VSH",
+  "AEP",
+  "LPLA",
+  "WDAY",
+  "NTR",
+  "AXTI",
+  "PAYX",
+  "CWEN",
+  "CART"
  ]
 }
