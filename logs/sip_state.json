@@ -1,318 +1,287 @@
 {
- "day": "2026-12-22",
+ "day": "2026-12-23",
  "orders": {
-  "PAYX": {
+  "CMPS": {
    "side": -1,
-   "qty": 12,
-   "level": 111.08,
-   "atr": 2.9716857142857123,
-   "entry_id": "42510863-fba6-45d2-bacd-c15bf1858579",
-   "stop_id": "closed-instead",
-   "fill": 110.791667,
-   "filled_qty": 12
-  },
-  "BJ": {
-   "side": 1,
-   "qty": 13,
-   "level": 97.83,
-   "atr": 2.560949999999999,
-   "entry_id": "9529f596-6125-4800-a712-5236989e144a",
+   "qty": 126,
+   "level": 10.7,
+   "atr": 0.6911714285714287,
+   "entry_id": "ec816092-6ba8-4d90-9eb4-48d3f4575bcf",
    "stop_id": null,
    "fill": null
+  },
+  "HPQ": {
+   "side": -1,
+   "qty": 42,
+   "level": 31.62,
+   "atr": 1.2990642857142856,
+   "entry_id": "b493f957-e378-431c-a21a-29a5f6d5e135",
+   "stop_id": "b0239b2f-0baf-4a50-b4ff-a6fd622f76ba",
+   "fill": 31.62,
+   "stop": 31.75,
+   "filled_qty": 42
+  },
+  "PNW": {
+   "side": -1,
+   "qty": 13,
+   "level": 98.14,
+   "atr": 2.2021071428571446,
+   "entry_id": "121bbfac-eb59-461f-98ce-2f6e6754f4b3",
+   "stop_id": "closed-instead",
+   "fill": 98.341539,
+   "filled_qty": 13
+  },
+  "ALM": {
+   "side": 1,
+   "qty": 148,
+   "level": 9.13,
+   "atr": 0.5709285714285712,
+   "entry_id": "6a8e9ebe-b654-4b0d-89a1-c4c5d35faf5a",
+   "stop_id": "closed-instead",
+   "fill": 9.16,
+   "filled_qty": 148
   },
   "MP": {
+   "side": 1,
+   "qty": 30,
+   "level": 44.38,
+   "atr": 2.860349999999999,
+   "entry_id": "4087fdc8-15e5-4b23-b594-7bd36d4a4b55",
+   "stop_id": "46d53206-f950-4f39-8c39-b3b5e8fc9bcd",
+   "fill": 44.42,
+   "stop": 44.13,
+   "filled_qty": 30
+  },
+  "FIGS": {
+   "side": 1,
+   "qty": 58,
+   "level": 23.15,
+   "atr": 0.9535500000000001,
+   "entry_id": "7116ed56-10a6-45a9-a9b5-503cd0fa7495",
+   "stop_id": "9580d791-5d8f-4f97-99ed-2292ece4d315",
+   "fill": 23.167414,
+   "stop": 23.07,
+   "filled_qty": 58
+  },
+  "SEI": {
    "side": -1,
-   "qty": 35,
-   "level": 37.61,
-   "atr": 2.5789214285714275,
-   "entry_id": "53db974d-438c-4f00-975b-13b9caa44bd2",
+   "qty": 19,
+   "level": 68.5,
+   "atr": 4.327142857142856,
+   "entry_id": "4edfb91f-b974-4005-9a4c-1e868ed1275e",
    "stop_id": null,
    "fill": null
   },
-  "CWEN": {
+  "ARIS": {
    "side": -1,
-   "qty": 41,
-   "level": 32.62,
-   "atr": 0.9509214285714288,
-   "entry_id": "eaeb97e7-f2b8-4bdb-a7ea-148b410a5aab",
-   "stop_id": "closed-instead",
-   "fill": 32.58,
-   "filled_qty": 41
-  },
-  "GILD": {
-   "side": 1,
-   "qty": 8,
-   "level": 162.61,
-   "atr": 3.967792857142858,
-   "entry_id": "4cce8dc7-9526-48da-a5a1-6de0173b7cb9",
-   "stop_id": "2df0ba09-4dbf-458d-853e-d35207df239a",
-   "fill": 162.63125,
-   "stop": 162.23,
-   "filled_qty": 8
-  },
-  "CRH": {
-   "side": -1,
-   "qty": 15,
-   "level": 86.37,
-   "atr": 3.279985714285714,
-   "entry_id": "19369efc-7c96-40ed-bc47-9545698057b3",
-   "stop_id": "844c6313-5152-4c99-af95-3a095566c633",
-   "fill": 86.292,
-   "stop": 86.62,
-   "filled_qty": 15
-  },
-  "DHR": {
-   "side": 1,
-   "qty": 5,
-   "level": 240.35,
-   "atr": 5.658221428571429,
-   "entry_id": "419e003a-56f9-4bbf-b8bf-077b1856a045",
+   "qty": 103,
+   "level": 13.07,
+   "atr": 0.6347142857142858,
+   "entry_id": "844c9f8f-a30f-439e-acab-879eb248095d",
    "stop_id": null,
    "fill": null
-  },
-  "GFS": {
-   "side": -1,
-   "qty": 35,
-   "level": 37.72,
-   "atr": 1.847528571428571,
-   "entry_id": "3594938b-af86-40ce-bcae-944b51c05840",
-   "stop_id": "e50e7dff-edf1-498d-9a62-981021701538",
-   "fill": 37.7,
-   "stop": 37.88,
-   "filled_qty": 35
-  },
-  "VMRK": {
-   "side": -1,
-   "qty": 20,
-   "level": 66.56,
-   "atr": 1.1315142857142868,
-   "entry_id": "6a2bb9d4-c73e-4ee5-84e3-a3549cb21237",
-   "stop_id": "83800564-0bdc-4531-86b1-9fdb5c01bd46",
-   "fill": 66.506,
-   "stop": 66.62,
-   "filled_qty": 20
-  },
-  "CLS": {
-   "side": -1,
-   "qty": 5,
-   "level": 229.11,
-   "atr": 15.181464285714293,
-   "entry_id": "3c48bb49-23b7-4973-9819-12b0c7a08ed1",
-   "stop_id": "57a87b20-68e8-41ad-ae2d-a1ebdf2e338f",
-   "fill": 228.62,
-   "stop": 230.14,
-   "filled_qty": 5
-  },
-  "CART": {
-   "side": -1,
-   "qty": 24,
-   "level": 56.2,
-   "atr": 0.807857142857142,
-   "entry_id": "66fe051d-da43-4e2e-a417-72558400d187",
-   "stop_id": "closed-instead",
-   "fill": 56.173333,
-   "filled_qty": 24
   }
  },
  "picked": true,
- "done": true,
+ "done": false,
  "restarts": {},
  "picks": [
   {
-   "symbol": "ELF",
+   "symbol": "BWXT",
+   "side": 1,
+   "high": 140.28,
+   "low": 139.45,
+   "atr": 4.432657142857143,
+   "rvol": 13.05,
+   "qty": 9
+  },
+  {
+   "symbol": "LBRT",
+   "side": 1,
+   "high": 12.67,
+   "low": 12.3,
+   "atr": 0.8185714285714286,
+   "rvol": 8.65,
+   "qty": 106
+  },
+  {
+   "symbol": "ALK",
    "side": -1,
-   "high": 100.56,
-   "low": 98.7,
-   "atr": 5.9526928571428614,
-   "rvol": 21.65,
+   "high": 36.61,
+   "low": 36.31,
+   "atr": 1.7722142857142853,
+   "rvol": 7.97,
+   "qty": 37
+  },
+  {
+   "symbol": "CMPS",
+   "side": -1,
+   "high": 11.43,
+   "low": 10.7,
+   "atr": 0.6911714285714287,
+   "rvol": 7.65,
+   "qty": 126
+  },
+  {
+   "symbol": "HPQ",
+   "side": -1,
+   "high": 31.91,
+   "low": 31.62,
+   "atr": 1.2990642857142856,
+   "rvol": 6.41,
+   "qty": 42
+  },
+  {
+   "symbol": "SONO",
+   "side": -1,
+   "high": 20.61,
+   "low": 20.395,
+   "atr": 0.9425357142857147,
+   "rvol": 6.34,
+   "qty": 66
+  },
+  {
+   "symbol": "PNW",
+   "side": -1,
+   "high": 100.35,
+   "low": 98.14,
+   "atr": 2.2021071428571446,
+   "rvol": 6.07,
    "qty": 13
   },
   {
-   "symbol": "PAYX",
+   "symbol": "RCI",
+   "side": 1,
+   "high": 37.81,
+   "low": 37.695,
+   "atr": 0.7265000000000005,
+   "rvol": 5.67,
+   "qty": 35
+  },
+  {
+   "symbol": "FLEX",
+   "side": 1,
+   "high": 83.82,
+   "low": 82.91,
+   "atr": 5.105892857142858,
+   "rvol": 5.13,
+   "qty": 16
+  },
+  {
+   "symbol": "VTR",
    "side": -1,
-   "high": 114.31,
-   "low": 111.085,
-   "atr": 2.9716857142857123,
-   "rvol": 20.23,
-   "qty": 12
+   "high": 90.79,
+   "low": 90.72,
+   "atr": 1.9507428571428531,
+   "rvol": 4.86,
+   "qty": 14
   },
   {
-   "symbol": "PBF",
+   "symbol": "ALM",
    "side": 1,
-   "high": 61.5,
-   "low": 61.01,
-   "atr": 2.7398642857142863,
-   "rvol": 13.61,
-   "qty": 22
-  },
-  {
-   "symbol": "TTAN",
-   "side": 1,
-   "high": 71.13,
-   "low": 70.8,
-   "atr": 4.8135714285714295,
-   "rvol": 13.01,
-   "qty": 19
-  },
-  {
-   "symbol": "BJ",
-   "side": 1,
-   "high": 97.83,
-   "low": 95.99,
-   "atr": 2.560949999999999,
-   "rvol": 8.17,
-   "qty": 13
-  },
-  {
-   "symbol": "VSH",
-   "side": 1,
-   "high": 25.29,
-   "low": 25.01,
-   "atr": 1.4228142857142865,
-   "rvol": 7.41,
-   "qty": 53
+   "high": 9.135,
+   "low": 8.82,
+   "atr": 0.5709285714285712,
+   "rvol": 4.57,
+   "qty": 148
   },
   {
    "symbol": "MP",
-   "side": -1,
-   "high": 38.825,
-   "low": 37.61,
-   "atr": 2.5789214285714275,
-   "rvol": 7.37,
-   "qty": 35
-  },
-  {
-   "symbol": "AEP",
    "side": 1,
-   "high": 125.32,
-   "low": 125.045,
-   "atr": 2.6023857142857167,
-   "rvol": 7.02,
-   "qty": 10
+   "high": 44.38,
+   "low": 42.5,
+   "atr": 2.860349999999999,
+   "rvol": 4.45,
+   "qty": 30
   },
   {
-   "symbol": "CWEN",
-   "side": -1,
-   "high": 32.745,
-   "low": 32.62,
-   "atr": 0.9509214285714288,
-   "rvol": 6.68,
-   "qty": 41
-  },
-  {
-   "symbol": "GILD",
+   "symbol": "FIGS",
    "side": 1,
-   "high": 162.61,
-   "low": 160.17,
-   "atr": 3.967792857142858,
-   "rvol": 6.15,
-   "qty": 8
+   "high": 23.15,
+   "low": 22.78,
+   "atr": 0.9535500000000001,
+   "rvol": 4.29,
+   "qty": 58
   },
   {
-   "symbol": "CRH",
+   "symbol": "SEI",
    "side": -1,
-   "high": 87.76,
-   "low": 86.37,
-   "atr": 3.279985714285714,
-   "rvol": 5.97,
-   "qty": 15
+   "high": 68.51,
+   "low": 68.5,
+   "atr": 4.327142857142856,
+   "rvol": 4.04,
+   "qty": 19
   },
   {
-   "symbol": "LPLA",
-   "side": -1,
-   "high": 247.495,
-   "low": 246.65,
-   "atr": 9.886242857142847,
-   "rvol": 5.57,
-   "qty": 5
-  },
-  {
-   "symbol": "WDAY",
-   "side": -1,
-   "high": 166.55,
-   "low": 165.57,
-   "atr": 6.087142857142855,
-   "rvol": 5.55,
-   "qty": 8
-  },
-  {
-   "symbol": "NTR",
-   "side": -1,
-   "high": 67.185,
-   "low": 67.155,
-   "atr": 1.6128642857142867,
-   "rvol": 5.46,
-   "qty": 20
-  },
-  {
-   "symbol": "AXTI",
-   "side": -1,
-   "high": 37.365,
-   "low": 34.85,
-   "atr": 3.4941642857142847,
-   "rvol": 5.46,
-   "qty": 38
-  },
-  {
-   "symbol": "DHR",
+   "symbol": "GEO",
    "side": 1,
-   "high": 240.355,
-   "low": 239.16,
-   "atr": 5.658221428571429,
-   "rvol": 5.4,
-   "qty": 5
+   "high": 34.38,
+   "low": 34.08,
+   "atr": 1.2094142857142849,
+   "rvol": 3.87,
+   "qty": 39
   },
   {
-   "symbol": "GFS",
+   "symbol": "SEDG",
    "side": -1,
-   "high": 38.01,
-   "low": 37.72,
-   "atr": 1.847528571428571,
-   "rvol": 5.13,
-   "qty": 35
+   "high": 20.76,
+   "low": 20.27,
+   "atr": 1.3621428571428569,
+   "rvol": 3.52,
+   "qty": 66
   },
   {
-   "symbol": "VMRK",
-   "side": -1,
-   "high": 66.77,
-   "low": 66.565,
-   "atr": 1.1315142857142868,
-   "rvol": 5.07,
-   "qty": 20
+   "symbol": "MRSH",
+   "side": 1,
+   "high": 211.19,
+   "low": 210.61,
+   "atr": 4.278985714285716,
+   "rvol": 3.33,
+   "qty": 6
   },
   {
-   "symbol": "CLS",
+   "symbol": "ARIS",
    "side": -1,
-   "high": 231.38,
-   "low": 229.11,
-   "atr": 15.181464285714293,
-   "rvol": 5.0,
-   "qty": 5
+   "high": 13.25,
+   "low": 13.07,
+   "atr": 0.6347142857142858,
+   "rvol": 3.15,
+   "qty": 103
   },
   {
-   "symbol": "CART",
-   "side": -1,
-   "high": 56.4,
-   "low": 56.2,
-   "atr": 0.807857142857142,
-   "rvol": 4.92,
-   "qty": 24
+   "symbol": "RMBS",
+   "side": 1,
+   "high": 94.41,
+   "low": 93.47,
+   "atr": 5.7344714285714256,
+   "rvol": 2.96,
+   "qty": 14
+  },
+  {
+   "symbol": "PLAY",
+   "side": 1,
+   "high": 8.38,
+   "low": 8.08,
+   "atr": 0.7256142857142857,
+   "rvol": 2.91,
+   "qty": 161
   }
  ],
- "budget": 27068.495,
+ "budget": 27046.535,
  "refused": [
-  "ELF",
-  "PBF",
-  "TTAN",
-  "VSH",
-  "AEP",
-  "LPLA",
-  "WDAY",
-  "NTR",
-  "AXTI",
-  "PAYX",
-  "CWEN",
-  "CART"
- ],
- "finished": true
+  "BWXT",
+  "LBRT",
+  "ALK",
+  "SONO",
+  "RCI",
+  "FLEX",
+  "VTR",
+  "GEO",
+  "SEDG",
+  "MRSH",
+  "RMBS",
+  "PLAY",
+  "ALM",
+  "PNW"
+ ]
 }
