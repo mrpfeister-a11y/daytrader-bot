@@ -104,9 +104,16 @@
    "pct": -0.161,
    "trades": 8,
    "won": 0
+  },
+  "2026-12-23": {
+   "mode": "trade",
+   "pnl": -48.25,
+   "pct": -0.178,
+   "trades": 5,
+   "won": 0
   }
  },
- "slippage_bps": 11.5,
- "real_days": 14,
- "real_total_pct": -2.84
+ "slippage_bps": 10.82,
+ "real_days": 15,
+ "real_total_pct": -3.02
 }
