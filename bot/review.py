@@ -267,6 +267,19 @@ def add_missed_days(sip_hist: dict) -> None:
             sip_hist.setdefault(d, round(float(v["pnl"]), 2))
 
 
+def expected_checks(c, day: str) -> int:
+    """How many 15-min checks fit in this day's session (13 on a 1 PM early close, 25 on a
+    full day). Falls back to a full day if the calendar can't be read."""
+    try:
+        from alpaca.trading.requests import GetCalendarRequest
+        d = datetime.fromisoformat(day).date()
+        cal = c.get_calendar(GetCalendarRequest(start=d, end=d))[0]
+        mins = (cal.close - cal.open).total_seconds() / 60 - config.FLATTEN_MINUTES_BEFORE_CLOSE
+        return max(1, int(mins // config.BAR_MINUTES))
+    except Exception:
+        return 25
+
+
 def daily_report(c, bundle, st: dict, day: str) -> tuple:
     """Returns (title, markdown, urgent)."""
     acct = c.get_account()
@@ -297,8 +310,9 @@ def daily_report(c, bundle, st: dict, day: str) -> tuple:
     cycles = st.get("cycles", {}).get(day, 0)
     restarts = st.get("restarts", {}).get(day, 0)
     problems = []
-    if cycles < 15:
-        problems.append(f"only {cycles} of ~24 checks ran today")
+    want = expected_checks(c, day)                  # early-close days have fewer (bug of Dec 24)
+    if cycles < 0.6 * want:
+        problems.append(f"only {cycles} of ~{want} checks ran today")
     if restarts:
         problems.append(f"restarted itself {restarts}x after a problem")
     if not st.get("guard_ok", True):

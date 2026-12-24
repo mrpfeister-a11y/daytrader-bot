@@ -551,4 +551,12 @@ for wf in ("bot.yml", "sip.yml"):
     after = txt.split("actions/checkout@v4", 1)[1][:200]
     ok("ref: main" in after, f"{wf}: every run loads the newest saved logs (bug of Nov 25)")
 
+print("12. early-close days expect fewer checks")
+from bot import review as _rv
+_half = FakeClient()
+_half.get_calendar = lambda req: [Obj(open=datetime(2026, 12, 24, 9, 30), close=datetime(2026, 12, 24, 13, 0))]
+ok(_rv.expected_checks(_half, "2026-12-24") == 13, "1 PM early close: ~13 checks expected (bug of Dec 24)")
+_half.get_calendar = lambda req: [Obj(open=datetime(2026, 12, 23, 9, 30), close=datetime(2026, 12, 23, 16, 0))]
+ok(_rv.expected_checks(_half, "2026-12-23") == 25, "full day: ~25 checks expected")
+
 print(f"\nALL {passed} TESTS PASSED")
