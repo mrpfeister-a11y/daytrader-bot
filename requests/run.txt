@@ -1,1 +1,11 @@
-session - backup starter 2026-12-24 09:40
+notify
+🛠️ Day-trader, Thu Dec 24 (half day): all fine, one report bug fixed.
+
+- Both bots ran. Report sent. Bot #9 made +$97 and closed everything.
+- The report said "only 13 of ~24 checks". That was a false alarm: on a 1 PM close only 13 checks fit, and all 13 ran. I fixed the report so it knows about early closes.
+- One Alpaca server error (500) hit a check. The bot retried on its own. No trades affected.
+- The full tests could not run in my sandbox (no internet for prices). The changed files compile, and I checked the new part by hand.
+
+Nothing for you to do. Market closed Fri Dec 25.
+
+Paper money - not financial advice.
