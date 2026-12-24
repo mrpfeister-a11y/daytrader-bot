@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/alpaca/common/rest.py", line 201, in _one_request
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://paper-api.alpaca.markets/v2/orders?status=closed&limit=500&after=2026-12-24T00%3A00%3A00-05%3A00
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/daytrader-bot/daytrader-bot/run.py", line 140, in session
+    live.cycle(c, bundle, st, watch)
+  File "/home/runner/work/daytrader-bot/daytrader-bot/bot/live.py", line 233, in cycle
+    day_pnl = own_day_pnl(c, today_ny(), is_dt) / equity if equity else 0.0
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/daytrader-bot/daytrader-bot/bot/live.py", line 83, in own_day_pnl
+    for o in fills_today(c, day):
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/daytrader-bot/daytrader-bot/bot/live.py", line 72, in fills_today
+    orders = c.get_orders(GetOrdersRequest(status=QueryOrderStatus.CLOSED, after=after, limit=500))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/alpaca/trading/client.py", line 125, in get_orders
+    response = self.get("/orders", params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/alpaca/common/rest.py", line 228, in get
+    return self._request("GET", path, data, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/alpaca/common/rest.py", line 131, in _request
+    return self._one_request(method, url, opts, retry)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/alpaca/common/rest.py", line 210, in _one_request
+    raise APIError(error, http_error)
+alpaca.common.exceptions.APIError: {"code":50010000,"message":"internal server error occurred"}

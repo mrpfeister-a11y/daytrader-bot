@@ -1,61 +1,62 @@
 {
- "day": "2026-12-23",
- "made": "2026-12-23T21:01:00+00:00",
+ "day": "2026-12-24",
+ "made": "2026-12-24T18:01:01+00:00",
  "account": {
-  "equity": 54044.82,
-  "day_usd": -48.25,
-  "day_pct": -0.0892,
-  "total_usd": -804.27,
-  "total_pct": -1.4663
+  "equity": 54141.68,
+  "day_usd": 97.01,
+  "day_pct": 0.1795,
+  "total_usd": -707.41,
+  "total_pct": -1.2897
  },
  "bot8": {
-  "budget": 27046.53,
+  "budget": 27022.33,
   "mode": "trade",
   "day_usd": 0.0,
   "day_pct": 0.0,
   "total_usd": 23.04,
-  "total_pct": 0.0852,
-  "checks": 25,
+  "total_pct": 0.0853,
+  "checks": 13,
   "problems": [
-   "bot #9: Alpaca refused 14 order(s)"
+   "only 13 of ~24 checks ran today",
+   "bot #9: Alpaca refused 11 order(s)"
   ],
   "trades": []
  },
  "bot9": {
-  "budget": 27046.53,
+  "budget": 27022.33,
   "mode": "trade",
-  "day_usd": -48.25,
-  "day_pct": -0.1784,
-  "total_usd": -823.75,
-  "total_pct": -3.0457,
+  "day_usd": 97.01,
+  "day_pct": 0.359,
+  "total_usd": -726.74,
+  "total_pct": -2.6894,
   "picked": 5,
   "triggered": 5,
-  "won": 0,
+  "won": 1,
   "results": [
    {
-    "symbol": "HPQ",
+    "symbol": "WYFI",
+    "side": "buy",
+    "pnl": 142.45
+   },
+   {
+    "symbol": "FRSH",
+    "side": "buy",
+    "pnl": -6.45
+   },
+   {
+    "symbol": "HOOD",
     "side": "short",
-    "pnl": -5.88
+    "pnl": -7.56
    },
    {
-    "symbol": "FIGS",
+    "symbol": "AGLT",
     "side": "buy",
-    "pnl": -7.39
+    "pnl": -14.05
    },
    {
-    "symbol": "PNW",
-    "side": "short",
-    "pnl": -8.17
-   },
-   {
-    "symbol": "ALM",
+    "symbol": "ANTO",
     "side": "buy",
-    "pnl": -11.84
-   },
-   {
-    "symbol": "MP",
-    "side": "buy",
-    "pnl": -14.97
+    "pnl": -17.38
    }
   ]
  }
