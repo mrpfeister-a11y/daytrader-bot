@@ -1,78 +1,75 @@
 {
- "day": "2026-12-23",
+ "day": "2026-12-24",
  "mode": "trade",
  "results": [
   {
-   "symbol": "FIGS",
+   "symbol": "WYFI",
    "side": 1,
-   "level": 23.15,
-   "fill": 23.167414,
+   "level": 7.28,
+   "fill": 7.34,
    "triggered": true,
-   "pnl": -7.39,
-   "slippage_bps": 7.52
+   "pnl": 142.45,
+   "slippage_bps": 82.42
   },
   {
-   "symbol": "HPQ",
+   "symbol": "FRSH",
+   "side": 1,
+   "level": 10.44,
+   "fill": 10.44,
+   "triggered": true,
+   "pnl": -6.45,
+   "slippage_bps": 0.0
+  },
+  {
+   "symbol": "ANTO",
+   "side": 1,
+   "level": 43.56,
+   "fill": 43.560645,
+   "triggered": true,
+   "pnl": -17.38,
+   "slippage_bps": 0.15
+  },
+  {
+   "symbol": "HOOD",
    "side": -1,
-   "level": 31.62,
-   "fill": 31.62,
+   "level": 75.88,
+   "fill": 75.855294,
    "triggered": true,
-   "pnl": -5.88,
-   "slippage_bps": -0.0
+   "pnl": -7.56,
+   "slippage_bps": 3.26
   },
   {
-   "symbol": "MP",
+   "symbol": "AGLT",
    "side": 1,
-   "level": 44.38,
-   "fill": 44.42,
+   "level": 16.14,
+   "fill": 16.179277,
    "triggered": true,
-   "pnl": -14.97,
-   "slippage_bps": 9.01
-  },
-  {
-   "symbol": "PNW",
-   "side": -1,
-   "level": 98.14,
-   "fill": 98.341539,
-   "triggered": true,
-   "pnl": -8.17,
-   "slippage_bps": -20.54
-  },
-  {
-   "symbol": "ALM",
-   "side": 1,
-   "level": 9.13,
-   "fill": 9.16,
-   "triggered": true,
-   "pnl": -11.84,
-   "slippage_bps": 32.86
+   "pnl": -14.05,
+   "slippage_bps": 24.34
   }
  ],
- "budget": 27046.535,
+ "budget": 27022.335,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 10.82,
-  "real_days": 15,
-  "real_total_pct": -3.02
+  "slippage_bps": 10.53,
+  "real_days": 16,
+  "real_total_pct": -2.66
  },
  "refused": [
-  "BWXT",
-  "LBRT",
-  "ALK",
-  "SONO",
-  "RCI",
-  "FLEX",
-  "VTR",
-  "GEO",
-  "SEDG",
-  "MRSH",
-  "RMBS",
-  "PLAY",
-  "ALM",
-  "PNW"
+  "CHYM",
+  "SKHY",
+  "CNX",
+  "CWEN",
+  "SCHW",
+  "CRDO",
+  "SMTC",
+  "ANF",
+  "NTR",
+  "VSXY",
+  "AGLT"
  ]
 }
