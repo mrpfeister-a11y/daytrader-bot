@@ -114,7 +114,7 @@
   }
  },
  "picked": true,
- "done": false,
+ "done": true,
  "restarts": {},
  "picks": [
   {
@@ -311,5 +311,6 @@
   "GRRR",
   "ARQQ",
   "TGT"
- ]
+ ],
+ "finished": true
 }

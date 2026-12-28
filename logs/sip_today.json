@@ -1,75 +1,93 @@
 {
- "day": "2026-12-24",
+ "day": "2026-12-28",
  "mode": "trade",
  "results": [
   {
-   "symbol": "WYFI",
+   "symbol": "RCL",
    "side": 1,
-   "level": 7.28,
-   "fill": 7.34,
+   "level": 302.07,
+   "fill": 302.4,
    "triggered": true,
-   "pnl": 142.45,
-   "slippage_bps": 82.42
+   "pnl": -0.08,
+   "slippage_bps": 10.92
   },
   {
-   "symbol": "FRSH",
-   "side": 1,
-   "level": 10.44,
-   "fill": 10.44,
-   "triggered": true,
-   "pnl": -6.45,
-   "slippage_bps": 0.0
-  },
-  {
-   "symbol": "ANTO",
-   "side": 1,
-   "level": 43.56,
-   "fill": 43.560645,
-   "triggered": true,
-   "pnl": -17.38,
-   "slippage_bps": 0.15
-  },
-  {
-   "symbol": "HOOD",
+   "symbol": "DNA",
    "side": -1,
-   "level": 75.88,
-   "fill": 75.855294,
+   "level": 6.5,
+   "fill": 6.45,
    "triggered": true,
-   "pnl": -7.56,
-   "slippage_bps": 3.26
+   "pnl": -12.48,
+   "slippage_bps": 76.92
   },
   {
-   "symbol": "AGLT",
-   "side": 1,
-   "level": 16.14,
-   "fill": 16.179277,
+   "symbol": "UMAC",
+   "side": -1,
+   "level": 12.05,
+   "fill": 12.023214,
    "triggered": true,
-   "pnl": -14.05,
-   "slippage_bps": 24.34
+   "pnl": -13.08,
+   "slippage_bps": 22.23
+  },
+  {
+   "symbol": "TGT",
+   "side": 1,
+   "level": 163.81,
+   "fill": 163.91,
+   "triggered": true,
+   "pnl": -4.24,
+   "slippage_bps": 6.1
+  },
+  {
+   "symbol": "ARQQ",
+   "side": 1,
+   "level": 18.71,
+   "fill": 18.8,
+   "triggered": true,
+   "pnl": -30.96,
+   "slippage_bps": 48.1
+  },
+  {
+   "symbol": "AMRX",
+   "side": 1,
+   "level": 22.76,
+   "fill": 22.77,
+   "triggered": true,
+   "pnl": -5.9,
+   "slippage_bps": 4.39
+  },
+  {
+   "symbol": "ALM",
+   "side": -1,
+   "level": 9.18,
+   "fill": 9.175034,
+   "triggered": true,
+   "pnl": -11.02,
+   "slippage_bps": 5.41
   }
  ],
- "budget": 27022.335,
+ "budget": 27070.765,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 10.53,
-  "real_days": 16,
-  "real_total_pct": -2.66
+  "slippage_bps": 10.82,
+  "real_days": 17,
+  "real_total_pct": -2.95
  },
  "refused": [
-  "CHYM",
-  "SKHY",
-  "CNX",
-  "CWEN",
-  "SCHW",
-  "CRDO",
-  "SMTC",
-  "ANF",
-  "NTR",
-  "VSXY",
-  "AGLT"
+  "BAX",
+  "KSS",
+  "SRPT",
+  "MAR",
+  "TPR",
+  "BTI",
+  "EUFN",
+  "GEO",
+  "GRRR",
+  "ARQQ",
+  "TGT"
  ]
 }
