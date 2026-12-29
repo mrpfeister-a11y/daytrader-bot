@@ -57,7 +57,7 @@
   }
  },
  "picked": true,
- "done": false,
+ "done": true,
  "restarts": {},
  "picks": [
   {
@@ -259,5 +259,6 @@
   "CHKP",
   "TALO",
   "BEP"
- ]
+ ],
+ "finished": true
 }
