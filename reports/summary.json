@@ -1,71 +1,61 @@
 {
- "day": "2026-12-28",
- "made": "2026-12-28T21:01:01+00:00",
+ "day": "2026-12-29",
+ "made": "2026-12-29T21:01:00+00:00",
  "account": {
-  "equity": 54063.77,
-  "day_usd": -77.76,
-  "day_pct": -0.1436,
-  "total_usd": -785.32,
-  "total_pct": -1.4318
+  "equity": 54006.49,
+  "day_usd": -57.08,
+  "day_pct": -0.1056,
+  "total_usd": -842.6,
+  "total_pct": -1.5362
  },
  "bot8": {
-  "budget": 27070.76,
+  "budget": 27031.78,
   "mode": "trade",
   "day_usd": 0.0,
   "day_pct": 0.0,
   "total_usd": 23.04,
-  "total_pct": 0.0851,
+  "total_pct": 0.0852,
   "checks": 25,
   "problems": [
-   "bot #9: Alpaca refused 11 order(s)"
+   "bot #9: Alpaca refused 16 order(s)"
   ],
   "trades": []
  },
  "bot9": {
-  "budget": 27070.76,
+  "budget": 27031.78,
   "mode": "trade",
-  "day_usd": -77.76,
-  "day_pct": -0.2872,
-  "total_usd": -804.5,
-  "total_pct": -2.9718,
-  "picked": 7,
-  "triggered": 7,
+  "day_usd": -57.08,
+  "day_pct": -0.2112,
+  "total_usd": -861.58,
+  "total_pct": -3.1873,
+  "picked": 5,
+  "triggered": 5,
   "won": 0,
   "results": [
    {
-    "symbol": "RCL",
+    "symbol": "BIP",
     "side": "buy",
-    "pnl": -0.08
+    "pnl": -4.5
    },
    {
-    "symbol": "TGT",
+    "symbol": "RLAY",
     "side": "buy",
-    "pnl": -4.24
+    "pnl": -7.42
    },
    {
-    "symbol": "AMRX",
-    "side": "buy",
-    "pnl": -5.9
-   },
-   {
-    "symbol": "ALM",
+    "symbol": "YOU",
     "side": "short",
-    "pnl": -11.02
+    "pnl": -11.77
    },
    {
-    "symbol": "DNA",
-    "side": "short",
-    "pnl": -12.48
-   },
-   {
-    "symbol": "UMAC",
-    "side": "short",
-    "pnl": -13.08
-   },
-   {
-    "symbol": "ARQQ",
+    "symbol": "BEP",
     "side": "buy",
-    "pnl": -30.96
+    "pnl": -13.32
+   },
+   {
+    "symbol": "GRRR",
+    "side": "buy",
+    "pnl": -20.07
    }
   ]
  }
