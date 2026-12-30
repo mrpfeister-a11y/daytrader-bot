@@ -1,54 +1,81 @@
 {
- "day": "2026-12-29",
+ "day": "2026-12-30",
  "mode": "trade",
  "results": [
   {
-   "symbol": "RLAY",
-   "side": 1,
-   "level": 25.46,
-   "fill": 25.47,
-   "triggered": true,
-   "pnl": -7.42,
-   "slippage_bps": 3.93
-  },
-  {
-   "symbol": "BIP",
-   "side": 1,
-   "level": 51.43,
-   "fill": 51.473077,
-   "triggered": true,
-   "pnl": -4.5,
-   "slippage_bps": 8.38
-  },
-  {
-   "symbol": "BEP",
-   "side": 1,
-   "level": 36.04,
-   "fill": 36.24,
-   "triggered": true,
-   "pnl": -13.32,
-   "slippage_bps": 55.49
-  },
-  {
-   "symbol": "YOU",
+   "symbol": "TRVI",
    "side": -1,
-   "level": 60.91,
-   "fill": 60.84,
+   "level": 14.39,
+   "fill": 14.36,
    "triggered": true,
-   "pnl": -11.77,
-   "slippage_bps": 11.49
+   "pnl": 61.38,
+   "slippage_bps": 20.85
   },
   {
-   "symbol": "GRRR",
-   "side": 1,
-   "level": 6.06,
-   "fill": 6.09,
+   "symbol": "CPRI",
+   "side": -1,
+   "level": 13.44,
+   "fill": 13.4,
    "triggered": true,
-   "pnl": -20.07,
-   "slippage_bps": 49.5
+   "pnl": -13.0,
+   "slippage_bps": 29.76
+  },
+  {
+   "symbol": "AXTA",
+   "side": -1,
+   "level": 37.8,
+   "fill": 37.76,
+   "triggered": true,
+   "pnl": -3.15,
+   "slippage_bps": 10.58
+  },
+  {
+   "symbol": "AVPT",
+   "side": 1,
+   "level": 20.64,
+   "fill": 20.82,
+   "triggered": true,
+   "pnl": -6.5,
+   "slippage_bps": 87.21
+  },
+  {
+   "symbol": "TREX",
+   "side": 1,
+   "level": 50.95,
+   "fill": 50.935,
+   "triggered": true,
+   "pnl": -7.15,
+   "slippage_bps": -2.94
+  },
+  {
+   "symbol": "ABT",
+   "side": 1,
+   "level": 113.13,
+   "fill": 113.19,
+   "triggered": true,
+   "pnl": -2.97,
+   "slippage_bps": 5.3
+  },
+  {
+   "symbol": "WULF",
+   "side": -1,
+   "level": 10.09,
+   "fill": 10.09,
+   "triggered": true,
+   "pnl": -13.3,
+   "slippage_bps": -0.0
+  },
+  {
+   "symbol": "XE",
+   "side": -1,
+   "level": 10.83,
+   "fill": 10.81,
+   "triggered": true,
+   "pnl": -13.64,
+   "slippage_bps": 18.47
   }
  ],
- "budget": 27031.785,
+ "budget": 27003.17,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
@@ -56,25 +83,21 @@
  "leverage": 1.0,
  "learned": {
   "slippage_bps": 10.87,
-  "real_days": 18,
+  "real_days": 19,
   "real_total_pct": -3.16
  },
  "refused": [
-  "IFF",
-  "WPC",
-  "HASI",
-  "FTV",
-  "CMBT",
-  "UTI",
-  "TRVI",
-  "IONQ",
-  "GGG",
-  "KVYO",
-  "TTE",
-  "VTWO",
-  "FCEL",
-  "CHKP",
-  "TALO",
-  "BEP"
+  "ZION",
+  "S",
+  "ESTC",
+  "AKAM",
+  "BNS",
+  "DLTR",
+  "AMKR",
+  "LYV",
+  "WULF",
+  "ABT",
+  "TREX",
+  "AVPT"
  ]
 }
