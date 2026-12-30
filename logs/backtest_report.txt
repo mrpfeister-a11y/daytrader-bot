@@ -1,41 +1,41 @@
 ==============================================================
  HONESTY TEST (walk-forward: only data the model had NOT seen)
 ==============================================================
- History used         2016-01-04 .. 2026-12-15 (2754 trading days)
+ History used         2016-01-04 .. 2026-12-30 (2764 trading days)
  Best way found       market-neutral (best 3 long, worst 3 short), hold 60 min,
                       trade when >= 62% sure
- Trading cost used    5.7 bps per side
+ Trading cost used    2.0 bps per side
 --------------------------------------------------------------
                               Validation         FINAL EXAM
  Period                 2019-01..2025-12   2025-12..2026-12
- Total return                      7.14%              0.02%
- Per year                           1.0%              0.02%
- Sharpe (yearly)                    1.37               0.15
- Max drawdown                     -0.58%             -0.14%
- Days it traded                 301/1746             13/252
- Won (days traded)                 55.8%              53.8%
- Trades                             1093                 34
- Right direction                   53.2%              50.5%
- Costs paid                        3.13%               0.1%
+ Total return                      8.04%              0.16%
+ Per year                          1.12%              0.16%
+ Sharpe (yearly)                    1.48               0.75
+ Max drawdown                     -0.61%             -0.19%
+ Days it traded                 298/1756             20/252
+ Won (days traded)                 57.0%              50.0%
+ Trades                             1086                 54
+ Right direction                   53.2%              51.8%
+ Costs paid                        1.09%              0.05%
 --------------------------------------------------------------
  All 16 ways tried (best validation first):
    style       hold  sure   valid. Sharpe/return   exam Sharpe/return
-   relative     60m  62%     1.37 /    7.14%      0.15 /    0.02%
-   relative     60m  66%     1.11 /    2.43%       1.0 /    0.06%
-   relative    120m  66%     0.85 /    4.36%     -0.13 /   -0.04%
-   relative    120m  62%     0.34 /    3.21%      0.16 /     0.1%
-   relative     60m  58%     0.13 /    1.32%      -2.1 /   -1.98%
-   direction    60m  66%    -0.17 /   -3.06%     -0.48 /    -0.2%
-   direction   120m  66%    -0.38 /    -7.6%     -0.83 /   -1.21%
-   relative    120m  58%    -0.62 /   -9.98%      -2.1 /   -3.59%
-   direction    60m  62%    -1.11 /  -21.57%     -1.08 /   -1.19%
-   direction   120m  62%    -1.44 /  -32.41%     -3.06 /   -7.32%
-   relative     60m  55%    -2.37 /  -38.24%     -5.35 /  -10.66%
-   relative    120m  55%    -2.68 /  -48.37%     -4.35 /  -11.03%
-   direction    60m  58%     -2.7 /  -57.32%     -3.85 /   -8.05%
-   direction   120m  58%    -2.76 /  -61.32%     -4.53 /  -16.89%
-   direction   120m  55%    -4.23 /  -82.38%     -5.86 /  -25.07%
-   direction    60m  55%    -4.86 /  -86.26%     -7.15 /  -23.54%
+   relative     60m  62%     1.48 /    8.04%      0.75 /    0.16%
+   relative    120m  66%     1.13 /    5.39%      -1.3 /   -0.26%
+   relative     60m  66%      1.1 /    2.46%       1.0 /    0.04%
+   relative    120m  62%     0.94 /    9.96%      0.45 /    0.36%
+   relative    120m  58%     0.74 /   14.18%     -1.25 /   -2.74%
+   relative     60m  58%     0.72 /    9.42%     -1.04 /   -1.21%
+   direction   120m  62%     0.46 /   12.99%      0.09 /     0.2%
+   relative     60m  55%     0.29 /    5.72%     -3.23 /   -7.55%
+   direction    60m  62%     0.17 /     3.3%      0.18 /    0.17%
+   direction   120m  66%    -0.01 /   -0.63%      0.81 /    1.21%
+   direction    60m  66%    -0.03 /   -0.59%      0.59 /    0.28%
+   relative    120m  55%    -0.17 /   -4.79%     -2.32 /   -6.58%
+   direction   120m  58%     -0.2 /   -7.51%     -1.08 /   -4.23%
+   direction    60m  58%    -0.32 /  -10.24%     -0.39 /   -1.14%
+   direction   120m  55%    -0.97 /  -32.36%     -1.57 /   -7.29%
+   direction    60m  55%    -1.01 /  -33.83%     -2.96 /  -10.94%
 --------------------------------------------------------------
  NO RELIABLE EDGE -> bot will watch but NOT trade
  (needs a final-exam Sharpe >= 1.0, a positive final-exam return, and a positive validation Sharpe)
