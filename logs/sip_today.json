@@ -1,103 +1,76 @@
 {
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "mode": "trade",
  "results": [
   {
+   "symbol": "MDB",
+   "side": -1,
+   "level": 281.96,
+   "fill": 281.51,
+   "triggered": true,
+   "pnl": -4.48,
+   "slippage_bps": 15.96
+  },
+  {
+   "symbol": "CHA",
+   "side": 1,
+   "level": 14.15,
+   "fill": 14.16,
+   "triggered": true,
+   "pnl": -4.75,
+   "slippage_bps": 7.07
+  },
+  {
+   "symbol": "BB",
+   "side": 1,
+   "level": 14.65,
+   "fill": 14.66,
+   "triggered": true,
+   "pnl": -9.07,
+   "slippage_bps": 6.83
+  },
+  {
    "symbol": "TRVI",
-   "side": -1,
-   "level": 14.39,
-   "fill": 14.36,
+   "side": null,
+   "level": null,
+   "fill": null,
    "triggered": true,
-   "pnl": 61.38,
-   "slippage_bps": 20.85
-  },
-  {
-   "symbol": "CPRI",
-   "side": -1,
-   "level": 13.44,
-   "fill": 13.4,
-   "triggered": true,
-   "pnl": -13.0,
-   "slippage_bps": 29.76
-  },
-  {
-   "symbol": "AXTA",
-   "side": -1,
-   "level": 37.8,
-   "fill": 37.76,
-   "triggered": true,
-   "pnl": -3.15,
-   "slippage_bps": 10.58
-  },
-  {
-   "symbol": "AVPT",
-   "side": 1,
-   "level": 20.64,
-   "fill": 20.82,
-   "triggered": true,
-   "pnl": -6.5,
-   "slippage_bps": 87.21
-  },
-  {
-   "symbol": "TREX",
-   "side": 1,
-   "level": 50.95,
-   "fill": 50.935,
-   "triggered": true,
-   "pnl": -7.15,
-   "slippage_bps": -2.94
-  },
-  {
-   "symbol": "ABT",
-   "side": 1,
-   "level": 113.13,
-   "fill": 113.19,
-   "triggered": true,
-   "pnl": -2.97,
-   "slippage_bps": 5.3
-  },
-  {
-   "symbol": "WULF",
-   "side": -1,
-   "level": 10.09,
-   "fill": 10.09,
-   "triggered": true,
-   "pnl": -13.3,
-   "slippage_bps": -0.0
-  },
-  {
-   "symbol": "XE",
-   "side": -1,
-   "level": 10.83,
-   "fill": 10.81,
-   "triggered": true,
-   "pnl": -13.64,
-   "slippage_bps": 18.47
+   "pnl": -1310.37,
+   "slippage_bps": null
   }
  ],
- "budget": 27003.17,
+ "budget": 26987.8475,
  "params": {
   "top_n": 20,
   "stop_atr": 0.1
  },
  "leverage": 1.0,
  "learned": {
-  "slippage_bps": 10.87,
-  "real_days": 19,
-  "real_total_pct": -3.16
+  "slippage_bps": 10.82,
+  "real_days": 20,
+  "real_total_pct": -8.08,
+  "paused": true,
+  "paused_on": "2026-12-31",
+  "just_paused": true
  },
  "refused": [
-  "ZION",
-  "S",
-  "ESTC",
-  "AKAM",
-  "BNS",
-  "DLTR",
-  "AMKR",
-  "LYV",
-  "WULF",
-  "ABT",
-  "TREX",
-  "AVPT"
+  "Z",
+  "SCCO",
+  "REPL",
+  "OGE",
+  "JMKE",
+  "DOCU",
+  "FBIN",
+  "AROC",
+  "WRB",
+  "HBM",
+  "PRM",
+  "FTRE",
+  "ACWI",
+  "CGAU",
+  "TTMI",
+  "TSCO",
+  "CHA",
+  "MDB"
  ]
 }
