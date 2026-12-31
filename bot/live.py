@@ -76,16 +76,74 @@ def fills_today(c, day: str) -> list:
     return out
 
 
-def own_day_pnl(c, day: str, mine) -> float:
-    """Today's profit/loss of one bot only: money in/out of its fills today + what its open
-    positions are worth now (a day trader starts every day flat, so this is exact)."""
-    cash = 0.0
+def prev_closes(symbols, day: str) -> dict:
+    """Last closing price before `day` for each symbol ({} if prices can't be fetched)."""
+    symbols = sorted(set(symbols))
+    if not symbols or not config.ALPACA_KEY:
+        return {}
+    try:
+        from alpaca.data.enums import DataFeed
+        from alpaca.data.historical import StockHistoricalDataClient
+        from alpaca.data.requests import StockBarsRequest
+        from alpaca.data.timeframe import TimeFrame
+        end = day_start_ny(day)
+        cl = StockHistoricalDataClient(config.ALPACA_KEY, config.ALPACA_SECRET)
+        df = cl.get_stock_bars(StockBarsRequest(symbol_or_symbols=symbols, timeframe=TimeFrame.Day,
+                                                start=end - timedelta(days=10), end=end,
+                                                feed=DataFeed.IEX)).df
+        if df.empty:
+            return {}
+        df = df.reset_index()
+        return {s: float(g.sort_values("timestamp")["close"].iloc[-1]) for s, g in df.groupby("symbol")}
+    except Exception as e:
+        log.warning("could not fetch previous closes: %s", str(e)[:120])
+        return {}
+
+
+def day_cash_by_symbol(c, day: str, mine) -> dict:
+    """{symbol: today's result} for one bot: money in/out of its fills today + what its open
+    positions are worth now, MINUS what it already held when the day began (valued at the
+    previous close). Normally a day trader starts flat, but a leftover that was only closed at
+    the next open (TRVI, Dec 30 -> 31) must not count its whole cover as a loss of today."""
+    by, net, first_px = {}, {}, {}
     for o in fills_today(c, day):
         if mine(o.symbol):
             q, p = float(o.filled_qty), float(o.filled_avg_price)
-            cash += q * p if o.side.value == "sell" else -q * p
-    mv = sum(float(p.market_value) for p in c.get_all_positions() if mine(p.symbol))
-    return cash + mv
+            sign = -1 if o.side.value == "sell" else 1
+            by[o.symbol] = by.get(o.symbol, 0.0) - sign * q * p
+            net[o.symbol] = net.get(o.symbol, 0.0) + sign * q
+            t = getattr(o, "filled_at", None)
+            if o.symbol not in first_px or (t is not None and first_px[o.symbol][0] is not None
+                                            and t < first_px[o.symbol][0]):
+                first_px[o.symbol] = (t, p)
+    held = {}
+    for pos in c.get_all_positions():
+        if mine(pos.symbol):
+            by[pos.symbol] = by.get(pos.symbol, 0.0) + float(pos.market_value)
+            held[pos.symbol] = pos
+    start_qty = {}
+    for s in set(net) | set(held):
+        q0 = (float(held[s].qty) if s in held else 0.0) - net.get(s, 0.0)
+        if abs(q0) > 1e-9:
+            start_qty[s] = q0
+    gone = [s for s in start_qty if s not in held]
+    closes = prev_closes(gone, day) if gone else {}
+    for s, q0 in start_qty.items():
+        px = None
+        if s in held and getattr(held[s], "lastday_price", None) not in (None, ""):
+            px = float(held[s].lastday_price)
+        elif s in closes:
+            px = closes[s]
+        elif s in first_px:          # no price: value it at its first fill today (counts ~0)
+            px = first_px[s][1]
+        if px is not None:
+            by[s] = by.get(s, 0.0) - q0 * px
+    return by
+
+
+def own_day_pnl(c, day: str, mine) -> float:
+    """Today's profit/loss of one bot only (see day_cash_by_symbol)."""
+    return sum(day_cash_by_symbol(c, day, mine).values())
 
 
 def is_dt(sym: str) -> bool:

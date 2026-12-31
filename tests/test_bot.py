@@ -545,6 +545,28 @@ held = model.hold_for_horizon(fr, np.array([1, 0, 0, 0, 0, -1, 0, 0]), 4)
 ok(list(held) == [1, 1, 1, 1, 0, -1, -1, -1], "backtest holds a trade for its horizon")
 ok(len(model.variants()) * len(config.ENTRY_PROBS) == 16, "16 ways of trading are compared")
 
+print("10b. a leftover closed at the next open is not counted as a whole loss")
+class _LeftClient:
+    def __init__(self, pos):
+        self.pos = pos
+    def get_all_positions(self):
+        return self.pos
+_cover = Obj(symbol="ZZZT", side=Obj(value="buy"), filled_qty="91", filled_avg_price="14.40",
+             filled_at=datetime.now(timezone.utc))
+_ft, _pc = live.fills_today, live.prev_closes
+live.fills_today = lambda c, day: [_cover]
+live.prev_closes = lambda syms, day: {"ZZZT": 14.30}
+ok(abs(live.own_day_pnl(_LeftClient([]), DAY9, sip.mine) - (-9.10)) < 1e-6,
+   "yesterday's short covered at the open counts only its move since the close (bug of Dec 31)")
+live.prev_closes = lambda syms, day: {}
+ok(abs(live.own_day_pnl(_LeftClient([]), DAY9, sip.mine)) < 1e-6,
+   "without a previous close the leftover counts ~0, never its whole value")
+_still = Obj(symbol="ZZZT", qty="-91", market_value=str(-91 * 14.50), lastday_price="14.30")
+live.fills_today = lambda c, day: []
+ok(abs(live.own_day_pnl(_LeftClient([_still]), DAY9, sip.mine) - (-18.20)) < 1e-6,
+   "a leftover still open counts only its move since yesterday's close")
+live.fills_today, live.prev_closes = _ft, _pc
+
 print("11. hand-over keeps the morning's logs")
 for wf in ("bot.yml", "sip.yml"):
     txt = (config.ROOT / ".github" / "workflows" / wf).read_text(encoding="utf-8")
