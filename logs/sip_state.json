@@ -1,125 +1,45 @@
 {
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "orders": {
-  "ABT": {
+  "FCX": {
    "side": 1,
-   "qty": 11,
-   "level": 113.13,
-   "atr": 2.0705642857142843,
-   "entry_id": "34f0090b-9bbb-4aae-a2ec-a38cc1a61933",
-   "stop_id": "closed-instead",
-   "fill": 113.19,
-   "filled_qty": 11
-  },
-  "XE": {
-   "side": -1,
-   "qty": 124,
-   "level": 10.83,
-   "atr": 0.8302571428571428,
-   "entry_id": "f5443498-5495-4dc3-9fb0-80399c8d463b",
-   "stop_id": "f3071014-158b-42d2-b843-b5720c4b0910",
-   "fill": 10.81,
-   "stop": 10.89,
-   "filled_qty": 124
-  },
-  "AVPT": {
-   "side": 1,
-   "qty": 65,
-   "level": 20.64,
-   "atr": 0.6011571428571436,
-   "entry_id": "1cddead4-6c14-4803-9ab0-5eb1b59c417c",
-   "stop_id": "closed-instead",
-   "fill": 20.82,
-   "filled_qty": 65
-  },
-  "NRG": {
-   "side": 1,
-   "qty": 12,
-   "level": 112.34,
-   "atr": 3.6489642857142854,
-   "entry_id": "7c7ebf80-8d54-4d1b-9ff0-0f7b2e9bf0c7",
+   "qty": 23,
+   "level": 57.48,
+   "atr": 1.5963357142857144,
+   "entry_id": "a482f284-91ef-46c8-bee1-b2ecee195ecd",
    "stop_id": null,
    "fill": null
   },
-  "TRVI": {
+  "MDB": {
    "side": -1,
-   "qty": 93,
-   "level": 14.39,
-   "atr": 0.6537500000000002,
-   "entry_id": "dcb6fdec-e99d-414e-af68-2bc2bb926905",
-   "stop_id": "cec557d8-052e-419d-a04e-cfa1c4fb768f",
-   "fill": 14.36,
-   "stop": 14.43,
-   "filled_qty": 93
-  },
-  "FA": {
-   "side": -1,
-   "qty": 66,
-   "level": 20.45,
-   "atr": 0.7455785714285715,
-   "entry_id": "6a8af512-0597-4732-a7b2-5242b23ff312",
-   "stop_id": null,
-   "fill": null
-  },
-  "ETN": {
-   "side": 1,
    "qty": 4,
-   "level": 335.45,
-   "atr": 9.88496428571429,
-   "entry_id": "ab0cdcf2-5824-418e-9788-dbd055c31176",
-   "stop_id": null,
-   "fill": null
-  },
-  "AXTA": {
-   "side": -1,
-   "qty": 35,
-   "level": 37.8,
-   "atr": 0.8299999999999998,
-   "entry_id": "e2d939f6-5f36-4d2b-8fb5-4e8c2b51987a",
-   "stop_id": "19daa656-e14f-48db-91dd-a21640e690a7",
-   "fill": 37.76,
-   "stop": 37.84,
-   "filled_qty": 35
-  },
-  "WULF": {
-   "side": -1,
-   "qty": 133,
-   "level": 10.09,
-   "atr": 0.9292857142857143,
-   "entry_id": "66c4eb93-3bdc-421d-a8aa-7d5042994849",
+   "level": 281.96,
+   "atr": 10.081521428571412,
+   "entry_id": "34d7f37b-74be-45d1-b8ae-1b9387084655",
    "stop_id": "closed-instead",
-   "fill": 10.09,
-   "filled_qty": 133
+   "fill": 281.51,
+   "filled_qty": 4
   },
-  "CPRI": {
-   "side": -1,
-   "qty": 100,
-   "level": 13.44,
-   "atr": 0.7163071428571428,
-   "entry_id": "40897be4-c787-4e7f-a7b7-df6a665ecc33",
-   "stop_id": "2d4442f3-19e6-4cd7-8254-06e596cf8142",
-   "fill": 13.4,
-   "stop": 13.47,
-   "filled_qty": 100
-  },
-  "ENPH": {
+  "BB": {
    "side": 1,
-   "qty": 59,
-   "level": 22.53,
-   "atr": 1.0608214285714292,
-   "entry_id": "5f8183e9-8872-4a03-b442-1fb35ab72753",
-   "stop_id": null,
-   "fill": null
+   "qty": 92,
+   "level": 14.65,
+   "atr": 0.7650142857142855,
+   "entry_id": "ba70763d-a454-4bed-882f-2f317f83af1e",
+   "stop_id": "f472b985-2601-4144-9eac-93cb9752e91e",
+   "fill": 14.66,
+   "stop": 14.58,
+   "filled_qty": 92
   },
-  "TREX": {
+  "CHA": {
    "side": 1,
-   "qty": 26,
-   "level": 50.95,
-   "atr": 1.795250000000001,
-   "entry_id": "6f708052-b26c-4d20-aaf0-a1645368d015",
+   "qty": 95,
+   "level": 14.15,
+   "atr": 0.5043142857142857,
+   "entry_id": "252788d2-e3e5-478a-b6b5-c11829e0f421",
    "stop_id": "closed-instead",
-   "fill": 50.935,
-   "filled_qty": 26
+   "fill": 14.16,
+   "filled_qty": 95
   }
  },
  "picked": true,
@@ -127,200 +47,205 @@
  "restarts": {},
  "picks": [
   {
-   "symbol": "ABT",
-   "side": 1,
-   "high": 113.13,
-   "low": 110.48,
-   "atr": 2.0705642857142843,
-   "rvol": 13.54,
-   "qty": 11
-  },
-  {
-   "symbol": "XE",
+   "symbol": "Z",
    "side": -1,
-   "high": 11.105,
-   "low": 10.83,
-   "atr": 0.8302571428571428,
-   "rvol": 9.42,
-   "qty": 124
+   "high": 26.18,
+   "low": 25.98,
+   "atr": 1.141785714285715,
+   "rvol": 21.74,
+   "qty": 51
   },
   {
-   "symbol": "AVPT",
+   "symbol": "FCX",
    "side": 1,
-   "high": 20.64,
-   "low": 20.0,
-   "atr": 0.6011571428571436,
-   "rvol": 7.28,
-   "qty": 65
+   "high": 57.48,
+   "low": 55.69,
+   "atr": 1.5963357142857144,
+   "rvol": 20.7,
+   "qty": 23
   },
   {
-   "symbol": "NRG",
+   "symbol": "SCCO",
    "side": 1,
-   "high": 112.345,
-   "low": 110.58,
-   "atr": 3.6489642857142854,
-   "rvol": 6.72,
-   "qty": 12
-  },
-  {
-   "symbol": "TRVI",
-   "side": -1,
-   "high": 14.685,
-   "low": 14.39,
-   "atr": 0.6537500000000002,
-   "rvol": 6.59,
-   "qty": 93
-  },
-  {
-   "symbol": "ZION",
-   "side": -1,
-   "high": 56.21,
-   "low": 56.06,
-   "atr": 1.2040285714285714,
-   "rvol": 5.85,
-   "qty": 24
-  },
-  {
-   "symbol": "S",
-   "side": 1,
-   "high": 38.92,
-   "low": 37.67,
-   "atr": 1.5344857142857145,
-   "rvol": 5.79,
-   "qty": 34
-  },
-  {
-   "symbol": "FA",
-   "side": -1,
-   "high": 20.975,
-   "low": 20.445,
-   "atr": 0.7455785714285715,
-   "rvol": 4.88,
-   "qty": 66
-  },
-  {
-   "symbol": "ESTC",
-   "side": 1,
-   "high": 80.89,
-   "low": 79.9,
-   "atr": 3.1371785714285707,
-   "rvol": 4.63,
-   "qty": 16
-  },
-  {
-   "symbol": "AKAM",
-   "side": 1,
-   "high": 127.79,
-   "low": 125.94,
-   "atr": 4.556971428571428,
-   "rvol": 4.1,
-   "qty": 10
-  },
-  {
-   "symbol": "ETN",
-   "side": 1,
-   "high": 335.45,
-   "low": 333.44,
-   "atr": 9.88496428571429,
-   "rvol": 3.75,
-   "qty": 4
-  },
-  {
-   "symbol": "AXTA",
-   "side": -1,
-   "high": 37.93,
-   "low": 37.8,
-   "atr": 0.8299999999999998,
-   "rvol": 3.73,
-   "qty": 35
-  },
-  {
-   "symbol": "WULF",
-   "side": -1,
-   "high": 10.64,
-   "low": 10.09,
-   "atr": 0.9292857142857143,
-   "rvol": 3.5,
-   "qty": 133
-  },
-  {
-   "symbol": "CPRI",
-   "side": -1,
-   "high": 13.57,
-   "low": 13.44,
-   "atr": 0.7163071428571428,
-   "rvol": 3.44,
-   "qty": 100
-  },
-  {
-   "symbol": "BNS",
-   "side": 1,
-   "high": 80.9,
-   "low": 80.635,
-   "atr": 1.1353285714285712,
-   "rvol": 3.39,
-   "qty": 16
-  },
-  {
-   "symbol": "DLTR",
-   "side": -1,
-   "high": 152.19,
-   "low": 151.45,
-   "atr": 4.995857142857139,
-   "rvol": 3.34,
+   "high": 150.585,
+   "low": 148.16,
+   "atr": 4.345385714285718,
+   "rvol": 16.42,
    "qty": 8
   },
   {
-   "symbol": "AMKR",
+   "symbol": "REPL",
+   "side": 1,
+   "high": 23.11,
+   "low": 22.82,
+   "atr": 1.259992857142857,
+   "rvol": 12.97,
+   "qty": 58
+  },
+  {
+   "symbol": "OGE",
+   "side": 1,
+   "high": 49.7,
+   "low": 49.62,
+   "atr": 0.7850714285714291,
+   "rvol": 12.01,
+   "qty": 27
+  },
+  {
+   "symbol": "JMKE",
    "side": -1,
-   "high": 30.31,
-   "low": 30.15,
-   "atr": 1.674899999999999,
-   "rvol": 3.28,
-   "qty": 44
+   "high": 18.16,
+   "low": 17.885,
+   "atr": 0.8300857142857142,
+   "rvol": 11.64,
+   "qty": 75
   },
   {
-   "symbol": "ENPH",
-   "side": 1,
-   "high": 22.53,
-   "low": 22.37,
-   "atr": 1.0608214285714292,
-   "rvol": 3.11,
-   "qty": 59
+   "symbol": "MDB",
+   "side": -1,
+   "high": 286.25,
+   "low": 281.965,
+   "atr": 10.081521428571412,
+   "rvol": 8.97,
+   "qty": 4
   },
   {
-   "symbol": "TREX",
-   "side": 1,
-   "high": 50.95,
-   "low": 50.86,
-   "atr": 1.795250000000001,
-   "rvol": 3.1,
-   "qty": 26
+   "symbol": "DOCU",
+   "side": -1,
+   "high": 81.9,
+   "low": 81.57,
+   "atr": 2.442649999999998,
+   "rvol": 8.48,
+   "qty": 16
   },
   {
-   "symbol": "LYV",
+   "symbol": "FBIN",
+   "side": -1,
+   "high": 45.0,
+   "low": 44.59,
+   "atr": 1.4846428571428565,
+   "rvol": 7.84,
+   "qty": 30
+  },
+  {
+   "symbol": "BB",
    "side": 1,
-   "high": 194.9,
-   "low": 194.02,
-   "atr": 3.9760714285714323,
-   "rvol": 2.96,
-   "qty": 6
+   "high": 14.65,
+   "low": 14.28,
+   "atr": 0.7650142857142855,
+   "rvol": 7.75,
+   "qty": 92
+  },
+  {
+   "symbol": "AROC",
+   "side": -1,
+   "high": 28.015,
+   "low": 27.89,
+   "atr": 0.7317071428571423,
+   "rvol": 7.33,
+   "qty": 48
+  },
+  {
+   "symbol": "WRB",
+   "side": 1,
+   "high": 74.53,
+   "low": 74.45,
+   "atr": 1.3299357142857144,
+   "rvol": 7.17,
+   "qty": 18
+  },
+  {
+   "symbol": "HBM",
+   "side": 1,
+   "high": 20.52,
+   "low": 19.94,
+   "atr": 0.672428571428571,
+   "rvol": 6.84,
+   "qty": 65
+  },
+  {
+   "symbol": "PRM",
+   "side": -1,
+   "high": 29.2,
+   "low": 28.93,
+   "atr": 1.6971142857142856,
+   "rvol": 6.55,
+   "qty": 46
+  },
+  {
+   "symbol": "FTRE",
+   "side": -1,
+   "high": 22.11,
+   "low": 22.09,
+   "atr": 1.0413142857142863,
+   "rvol": 6.47,
+   "qty": 61
+  },
+  {
+   "symbol": "ACWI",
+   "side": -1,
+   "high": 149.915,
+   "low": 149.58,
+   "atr": 2.1006428571428586,
+   "rvol": 6.45,
+   "qty": 9
+  },
+  {
+   "symbol": "CGAU",
+   "side": 1,
+   "high": 19.13,
+   "low": 18.885,
+   "atr": 0.5942785714285714,
+   "rvol": 6.01,
+   "qty": 70
+  },
+  {
+   "symbol": "CHA",
+   "side": 1,
+   "high": 14.155,
+   "low": 14.06,
+   "atr": 0.5043142857142857,
+   "rvol": 5.3,
+   "qty": 95
+  },
+  {
+   "symbol": "TTMI",
+   "side": -1,
+   "high": 66.07,
+   "low": 65.78,
+   "atr": 4.036428571428572,
+   "rvol": 5.09,
+   "qty": 20
+  },
+  {
+   "symbol": "TSCO",
+   "side": -1,
+   "high": 35.87,
+   "low": 35.62,
+   "atr": 1.0469928571428586,
+   "rvol": 4.9,
+   "qty": 37
   }
  ],
- "budget": 27003.17,
+ "budget": 26987.8475,
  "refused": [
-  "ZION",
-  "S",
-  "ESTC",
-  "AKAM",
-  "BNS",
-  "DLTR",
-  "AMKR",
-  "LYV",
-  "WULF",
-  "ABT",
-  "TREX",
-  "AVPT"
- ],
- "finished": true
+  "Z",
+  "SCCO",
+  "REPL",
+  "OGE",
+  "JMKE",
+  "DOCU",
+  "FBIN",
+  "AROC",
+  "WRB",
+  "HBM",
+  "PRM",
+  "FTRE",
+  "ACWI",
+  "CGAU",
+  "TTMI",
+  "TSCO",
+  "CHA",
+  "MDB"
+ ]
 }
