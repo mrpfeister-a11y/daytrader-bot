@@ -1,36 +1,57 @@
 {
- "day": "2026-12-30",
- "made": "2026-12-30T23:03:52+00:00",
+ "day": "2026-12-31",
+ "made": "2026-12-31T21:01:01+00:00",
  "account": {
-  "equity": 54008.01,
-  "day_usd": 1.67,
-  "day_pct": 0.0031,
-  "total_usd": -841.08,
-  "total_pct": -1.5334
+  "equity": 53953.21,
+  "day_usd": -22.49,
+  "day_pct": -0.0417,
+  "total_usd": -895.88,
+  "total_pct": -1.6334
  },
  "bot8": {
-  "budget": 27003.17,
+  "budget": 26987.85,
   "mode": "trade",
   "day_usd": 0.0,
   "day_pct": 0.0,
   "total_usd": 23.04,
-  "total_pct": 0.0853,
-  "checks": 17,
+  "total_pct": 0.0854,
+  "checks": 25,
   "problems": [
-   "bot #9 results missing"
+   "bot #9: Alpaca refused 18 order(s)"
   ],
   "trades": []
  },
  "bot9": {
-  "budget": 27003.17,
-  "mode": "missing",
-  "day_usd": 0,
-  "day_pct": 0.0,
-  "total_usd": -861.58,
-  "total_pct": -3.1907,
-  "picked": 0,
-  "triggered": 0,
+  "budget": 26987.85,
+  "mode": "trade",
+  "day_usd": -1328.67,
+  "day_pct": -4.9232,
+  "total_usd": -2188.58,
+  "total_pct": -8.1095,
+  "picked": 4,
+  "triggered": 4,
   "won": 0,
-  "results": []
+  "results": [
+   {
+    "symbol": "MDB",
+    "side": "short",
+    "pnl": -4.48
+   },
+   {
+    "symbol": "CHA",
+    "side": "buy",
+    "pnl": -4.75
+   },
+   {
+    "symbol": "BB",
+    "side": "buy",
+    "pnl": -9.07
+   },
+   {
+    "symbol": "TRVI",
+    "side": "short",
+    "pnl": -1310.37
+   }
+  ]
  }
 }
