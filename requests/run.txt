@@ -1,12 +1,1 @@
-notify
-🛠️ Bot #9 showed a fake -$1,310 loss today. I fixed it.
-
-What broke: TRVI (a short from Dec 30) was left open overnight. The safety sweep closed it at this morning's open, as designed. But the profit/loss code assumed every day starts with nothing held, so it counted the whole $1,310 buy-back as today's loss. The real move was small: the whole account was only -$22 today.
-
-What I changed: today's result now counts only the change since yesterday's close for anything held overnight. The daily report, bot #9's learning and its daily loss stop all use this. Strategy, limits and schedule are unchanged.
-
-Tests: I added 3 new checks. Yahoo is blocked from my side, so I ran the suite with made-up price data in its place: all 79 passed.
-
-For you, no action needed: bot #9 paused itself today (losing after 20 real days). The fake loss pushed its total to -8.1%. Without it the total is still about -3%, so the pause would have happened anyway. Today's -$1,310 entry stays in its history as written. Bot #8 ran all day, 25 checks, no trades.
-
-Paper money - not financial advice.
+session - backup starter 2027-01-01 08:40
